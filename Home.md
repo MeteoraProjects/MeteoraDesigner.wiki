@@ -6,6 +6,8 @@ Konstantin Mavropulo
 ### Reviewers
 Prokhor Krylov
 
+### [Project's-plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-plan)
+
 ### Project Deadlines
 * [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - till the 22th of January
 * Iteration second - till the 29th of January

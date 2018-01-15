@@ -7,7 +7,7 @@ Konstantin Mavropulo
 Prokhor Krylov
 
 ### Project Deadlines
-* first iteration - till the 22th of January
-* second iteration - till the 29th of January
-* third iteration - till the 29th of February
-* forth iteration - till the 29th of March
+* Iteration first - till the 22th of January
+* Iteration second - till the 29th of January
+* Iteration third - till the 29th of February
+* Iteration forth - till the 29th of March

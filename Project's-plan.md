@@ -16,7 +16,7 @@ The team members communicating via Skype, Telegram, email and have weekly meeten
   * the Developer breaks up into the part (iterations and smaller) the project's task, setting the deadlines
   * the Developer does the task's parts
   * the Developer covers the backend and frontend by the tests
-  * the Reviewer proposes the review, which are considered by the Developer, who adds corresponding fixes, upgrades, visions and scopes (if it's possible and can be effectively implemented)
+  * the Reviewer proposes the reviews, which are considered by the Developer, who adds corresponding fixes, upgrades, visions and scopes (if it's possible and can be effectively implemented)
 * When the releases are made:
   * the releases are made after the iteration or other step is done and are corresponded to the stated goals
 * What is the definition of DONE on each task

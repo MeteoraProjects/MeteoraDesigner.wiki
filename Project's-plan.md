@@ -22,4 +22,4 @@ The team members communicating via Skype, Telegram, email and have weekly meeten
 * What is the definition of DONE on each task
   * a task is declared DONE in the case if the functionality have been implemented, tested, reviewed, and, optionally, builded by Travis CI and/or deployed on Heroku
 
-#[Projec'ts deadline](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-deadlines)
+[#Projec'ts deadline](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-deadlines)

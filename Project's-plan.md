@@ -5,7 +5,7 @@
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
 # Communication
-The team members communicating via Skype, Telegram and have weekly meetengs.
+The team members communicating via Skype, Telegram, email and have weekly meetengs.
 
 # Work Process
 * Who determines the product requirements:
@@ -17,3 +17,7 @@ The team members communicating via Skype, Telegram and have weekly meetengs.
   * the Developer does the task's parts
   * the Developer covers the backend and frontend by the tests
   * the Reviewer proposes the review, which are considered by the Developer, who adds corresponding fixes, upgrades, visions and scopes (if it's possible and can be effectively implemented)
+* When the releases are made:
+  * the releases are made after the iteration or other step is done and are corresponded to the stated goals
+* What is the definition of DONE on each task
+  * a task is declared DONE in the case if the functionality have been implemented, tested, reviewed, and, optionally, builded by Travis CI and/or deployed on Heroku

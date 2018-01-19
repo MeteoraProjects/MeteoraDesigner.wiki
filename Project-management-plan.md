@@ -1,9 +1,10 @@
-## Roles in project <a name="projectMembers"></a>
+## Roles in project
 | Full name  | GitHub username | Role|
 | ------------- | ------------- |------------- |
 | Konstantin Mavropulo  | kmavropulo  | Full-Stack Developer |
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
+ <a name="projectMembers"></a>
 ## Communication
 The team members communicating via Skype, Telegram, email and have weekly meetengs.
 

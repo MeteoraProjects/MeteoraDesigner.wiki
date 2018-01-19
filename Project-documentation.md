@@ -5,3 +5,4 @@
 * [architecture and design](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Architecture-and-design)
 * [finit-state machines requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Finite-state-machines-requirements)
 * user documentation
+* market requirements

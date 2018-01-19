@@ -1,12 +1,12 @@
 # Welcome to the MeteoraDesigner wiki!
 
 ### Project members
-Konstantin Mavropulo - Developer
+| Full name  | GitHub username | Role|
+| ------------- | ------------- |------------- |
+| Konstantin Mavropulo  | kmavropulo  | Full-Stack Developer |
+| Prokhor Krylov  | //TODO  | Reviewer |
 
-Prokhor Krylov - Reviewer
 
 ### [Project documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-documentation)
 
 ### [Project's deadlines](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-Deadlines)
-
-### Other

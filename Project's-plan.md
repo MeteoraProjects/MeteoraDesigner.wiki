@@ -1,13 +1,13 @@
-# Roles in project
+## Roles in project
 | Full name  | GitHub username | Role|
 | ------------- | ------------- |------------- |
 | Konstantin Mavropulo  | kmavropulo  | Full-Stack Developer |
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
-# Communication
+## Communication
 The team members communicating via Skype, Telegram, email and have weekly meetengs.
 
-# Work Process
+## Work Process
 * Who determines the product requirements:
   * most of the product's recuirements are determined by the Konstantin Mavropulo, the initiator of the project
 * When the review is made:

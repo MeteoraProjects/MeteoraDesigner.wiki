@@ -4,4 +4,4 @@
 
 ### [Project documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-documentation)
 
-### [Project deadlines](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-managment-plan#projectDeadlines)
+### [Project deadlines](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-management-plan#projectDeadlines)

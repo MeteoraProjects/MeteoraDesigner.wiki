@@ -4,6 +4,11 @@
 | Konstantin Mavropulo  | kmavropulo  | Full-Stack Developer |
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
+## <a name="projectDeadlines">Project deadlines</a>
+* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - till the 22th of January
+* Iteration second - till the 29th of January
+* Iteration third - till the 29th of February
+* Iteration forth - till the 29th of March
  
 ## Communication
 The team members communicating via Skype, Telegram, email and have weekly meetengs.
@@ -22,9 +27,3 @@ The team members communicating via Skype, Telegram, email and have weekly meeten
   * the releases are made after the iteration or other step is DONE and are corresponded to the stated goals
 * What is the definition of DONE on each task
   * a task is declared DONE in the case if the functionality have been implemented, tested, reviewed, and, optionally, builded by Travis CI and/or deployed on Heroku
-
-## <a name="projectDeadlines">Project deadlines</a>
-* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - till the 22th of January
-* Iteration second - till the 29th of January
-* Iteration third - till the 29th of February
-* Iteration forth - till the 29th of March

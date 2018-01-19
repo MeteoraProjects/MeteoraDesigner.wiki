@@ -1,4 +1,4 @@
-### Project documentation's most essential elements
+## Project documentation:
 * [project management plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-plan)
 * [project testing plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Test-plan)
 * user roles

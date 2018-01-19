@@ -4,7 +4,5 @@
 * [software requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Software-requirements)
 * [architecture and design](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Architecture-and-design)
 * object model
-* process workflow (entities transitions)
-
-
+* [finit-state machines requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Finite-state-machines-requirements)
 * user documentation

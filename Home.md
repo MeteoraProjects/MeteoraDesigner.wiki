@@ -1,6 +1,6 @@
 # Welcome to the MeteoraDesigner wiki!
 
-### [Project members](#projectMembers)
+### [Project members](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-management-plan#projectMembers)
 
 ### [Project documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-documentation)
 

@@ -1,4 +1,4 @@
-## <a name="projectMembers">Roles in project</a>
+## **<a name="projectMembers">Roles in project</a>**
 | Full name  | GitHub username | Role|
 | ------------- | ------------- |------------- |
 | Konstantin Mavropulo  | kmavropulo  | Full-Stack Developer |

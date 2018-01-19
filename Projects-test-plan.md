@@ -18,3 +18,5 @@
   * internatioalisation testing
 ## Schedule (testing workflow)
   * during the development at any moment or/and after finishing of every application layer's basic functionality
+## Test cases
+  * //TODO

@@ -2,8 +2,7 @@
 * [project management plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-plan)
 * [project testing plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Test-plan)
 * [software requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Software-requirements)
-* architecture and design
-* test cases
+* [architecture and design](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Architecture-and-design)
 * object model
 * process workflow (entities transitions)
 

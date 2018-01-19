@@ -1,4 +1,4 @@
-### Requirements
+### Project documentation's most essential elements
 * [project's plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-plan)
 * user roles
 * functional requirements

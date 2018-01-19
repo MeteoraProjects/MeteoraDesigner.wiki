@@ -1,13 +1,11 @@
 * project vision
 * [project management plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project's-plan)
 * [project testing plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Test-plan)
-* user roles
-* functional requirements
-* non-functional requirements
-* use cases
+* [software requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Software-requirements)
+* architecture and design
 * test cases
 * object model
 * process workflow (entities transitions)
-* architecture and design
+
 
 * user documentation

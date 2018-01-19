@@ -1,1 +1,2 @@
 * [Finite-state machines requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Finite-state-machines-requirements)
+* [Database scheme](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Database-scheme)

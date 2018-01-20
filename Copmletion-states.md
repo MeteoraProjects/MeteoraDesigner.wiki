@@ -31,6 +31,12 @@
 * to active state is possible from enabled, freezed and completed states
   * the progress must be less than 100%
   * optional - logging the changing state
+* to freezed state is possible from enabled, active and completed states
+  * the progress must be less than 100%
+  * optional - logging the changing state
+* to completed state is possible from enabled, active and freezed states
+  * the progress must be equal to 100%
+  * optional - logging the changing state
 
 
 ## 

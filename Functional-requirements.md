@@ -47,7 +47,7 @@
 * task can have special custom metrics
 * task can have multiple contexts
 * context can have multiple internal contexts and multiple external contexts
-* user can find the tasks sorted by start timestamp
+* user can use search service to find the tasks, sorted by start timestamp, whith lifetimes that belong to the time periods
   * yesterday's tasks
   * today's tasks
   * tomorrow's tasks

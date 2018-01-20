@@ -1,6 +1,8 @@
 ## Mandatory requirements
+* web application
 * authentification and autorization
-* ability to add/read/modify/delete the tasks with description and planned start/end timestamps
+* ability to create/read/update/delete tasks
+* task must have description and planned start/end timestamps
 * task can have multiple internal subtasks and multiple external tasks
 * task can have multiple parent tasks and multiple children tasks
 * task can have five main completion states (disabled, enabled, active, freezed, completed)

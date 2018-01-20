@@ -1,5 +1,6 @@
 ## Self completion states description
 * self completion state are status of every task, describing the task's self conditions in the context of the completeon stage
+* task must have one and only self completion state at any moment
 * self completeon states are
   * disabled
     * state for tasks that are drafts

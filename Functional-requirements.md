@@ -11,7 +11,12 @@
 * task must have description and planned start/end timestamps
 * task can have multiple internal subtasks and multiple external tasks
 * task can have multiple parent tasks and multiple children tasks
-* task can have five main completion states (disabled, enabled, active, freezed, completed)
+* task can have five main completion states
+  * disabled
+  * enabled
+  * active
+  * freezed
+  * completed
 * task can have special state freezedBy
 * task must have one and only main completion state at any moment moment
 * task can have eight main internal execution states (serial, serial strict, concurrent, concurrent strict, parallel, parallel strict, mono, mono strict)

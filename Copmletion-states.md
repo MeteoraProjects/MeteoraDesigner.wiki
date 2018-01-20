@@ -1,5 +1,5 @@
 ## Self completion states description
-* self completion state are status of every task, describing the task's self conditions in the context of the completeon stage
+* self completion states are mandatory statuses, describing the task's self conditions in the context of the completeon stage
 * task must have one and only self completion state at any moment
 * self completeon states are
   * disabled
@@ -22,24 +22,24 @@
 ## Switching between the self task's states basic rules
 * to disabled state is possible from any other state
   * checking that fields set is unique
-  * when user creating draft task the progress is automatically setting to zero
+  * when user creating draft task the progress of the task and all internal tasks is automatically setting to zero
   * when user creating the draft from existing task, the clone of the existing task is creating and the clone's progress is automatically setting to zero
   * optional - logging the changing state
 * to enabled state is possible from any other state
-  * the progress is automatically setting to zero
+  * the progress of the task and all internal tasks is automatically setting to zero
   * when user creating new task the state is automatically setting to enabled
   * optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
-  * the progress must be less than 100%
+  * the progress of the task and all internal tasks must be less than 100%
   * optional - logging the changing state
 * to freezed state is possible from enabled, active and completed states
-  * the progress must be less than 100%
+  * the progress of the task and all internal tasks must be less than 100%
   * optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
-  * the progress must be equal to 100%
+  * the progress of the task and all internal tasks must be equal to 100 (except the cases for non-strict execution state owners, where )
   * optional - logging the changing state
 
-## External completion states description
-* main completion state are status of every task, describing the external conditions in the context of the completeon 
-
+## Inherited completion states description
+* inherited completion state are optonal, describing the inherited conditions in the context of the completion 
+* task can have multiple inherited completion state at any moment
 ## 

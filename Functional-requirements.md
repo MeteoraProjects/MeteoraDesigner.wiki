@@ -12,5 +12,7 @@
 * task must have one and only main internal execution state at any moment
 * task can have eight nine external execution states (serial, serial strict, concurrent, concurrent strict, parallel, parallel strict, mono, mono strict, any)
 * task must have one and only main external execution state at any moment
+* task can have main metrics (importance, urgency and stability)
+* task can have special custom metrics
 * task can have multiple contexts
 * context can have multiple internal contexts and multiple external contexts

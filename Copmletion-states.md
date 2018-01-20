@@ -1,7 +1,7 @@
 ## Self completion states description
-* self completion states are mandatory statuses, describing the task's self conditions in the context of the completeon stage
-* task must have one and only self completion state at any moment
-* self completeon states are
+* description - describing the task's self conditions in the context of the completeon stage
+* mandatory - task must have one and only self completion state at any moment
+* list - self completeon states are
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
@@ -40,6 +40,11 @@
   * optional - logging the changing state
 
 ## Inherited completion states description
-* inherited completion state are optonal, describing the inherited conditions in the context of the completion 
-* task can have multiple inherited completion state at any moment
+* description - describing the inherited conditions in the context of the completion 
+* optional - task can have multiple inherited completion state at any moment
+* list - inherited completeon states are
+  * freezedBy
+    * state for tasks that are drafts
+    * always unique (fields set is unique)
+    * progress must be equal to zero
 ## 

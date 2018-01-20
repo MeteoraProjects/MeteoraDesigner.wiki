@@ -3,6 +3,6 @@
 * [project test plan](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-test-plan)
 * [software requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Software-requirements)
 * [architecture and design](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Architecture-and-design)
-* [finit-state machines requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Finite-state-machines-requirements)
+* [technical specifications](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Technical-specifications)
 * [market requirements](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Market-requirements)
 * [user documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/User-documentation)

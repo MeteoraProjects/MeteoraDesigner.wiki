@@ -16,3 +16,13 @@
   * completed (any used task with progress 100 %)
     * any successfully completed task
     * progress must be equal to 100 percent
+
+## Switching between the main task's states basic rules
+* to disabled state from any other
+  * checking that fields set is unique
+  * when user creating draft task the progress is automatically setting to zero
+  * when user creating the draft from existing task, the clone of the existing task is creating and the clone's progress is automatically setting to zero
+
+
+
+## 

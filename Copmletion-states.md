@@ -1,5 +1,6 @@
 ## Main completion states description
-* main states are
+* main completion state are status of every task, describing the internal conditions in the context of the completeon stage
+* main completeon states are
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
@@ -18,11 +19,18 @@
     * progress must be equal to 100 percent
 
 ## Switching between the main task's states basic rules
-* to disabled state from any other
+* to disabled state is possible from any other state
   * checking that fields set is unique
   * when user creating draft task the progress is automatically setting to zero
   * when user creating the draft from existing task, the clone of the existing task is creating and the clone's progress is automatically setting to zero
-
+  * optional - logging the changing state
+* to enabled state is possible from any other state
+  * the progress is automatically setting to zero
+  * when user creating new task the state is automatically setting to enabled
+  * optional - logging the changing state
+* to active state is possible from enabled, freezed and completed states
+  * the progress must be less than 100%
+  * optional - logging the changing state
 
 
 ## 

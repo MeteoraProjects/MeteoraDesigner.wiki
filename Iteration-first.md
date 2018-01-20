@@ -1,1 +1,1 @@
-During first iteration have to be implemented the most important parts of [project documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-documentation).
+During first iteration will be implemented the most important parts of [project documentation](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Project-documentation).

@@ -1,6 +1,6 @@
-## Main completion states description
-* main completion state are status of every task, describing the internal conditions in the context of the completeon stage
-* main completeon states are
+## Self completion states description
+* self completion state are status of every task, describing the task's self conditions in the context of the completeon stage
+* self completeon states are
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
@@ -18,7 +18,7 @@
     * any successfully completed task
     * progress must be equal to 100 percent
 
-## Switching between the main task's states basic rules
+## Switching between the self task's states basic rules
 * to disabled state is possible from any other state
   * checking that fields set is unique
   * when user creating draft task the progress is automatically setting to zero
@@ -38,5 +38,7 @@
   * the progress must be equal to 100%
   * optional - logging the changing state
 
+## External completion states description
+* main completion state are status of every task, describing the external conditions in the context of the completeon 
 
 ## 

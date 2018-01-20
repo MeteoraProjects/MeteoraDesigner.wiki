@@ -9,14 +9,15 @@
 ### User requirements
 * ability to create/read/update/delete tasks
 * task must have description and planned start/end timestamps
+* if the completion timestamp is less, than the current time, user must recieve the notice 
 * task can have multiple internal subtasks and multiple external tasks
 * task can have multiple parent tasks and multiple children tasks
 * task can have five main completion states
-  * disabled
-  * enabled
-  * active
-  * freezed
-  * completed
+  * disabled (always unique draft tasks with progress equals to zero)
+  * enabled (any used task with progress equals to zero)
+  * active (any used task with progress from zero till the 99,(9) percent)
+  * freezed (any used task with progress from zero till the 99,(9) percent, that is blocked by user)
+  * completed (any used task with progress 100 %)
 * task must have one and only main completion state at any moment moment
 * task can have special state freezedBy
 * task can have eight main internal execution states
@@ -47,7 +48,7 @@
 * task can have special custom metrics
 * task can have multiple contexts
 * context can have multiple internal contexts and multiple external contexts
-* user can use search service to find the tasks, sorted by start timestamp, whith lifetimes that belong to the time periods
+* user can use quick search service to find the tasks, sorted by start timestamp, whith lifetimes that belong to the time periods
   * yesterday's tasks
   * today's tasks
   * tomorrow's tasks
@@ -70,5 +71,12 @@
   * tasks for the period, previous a given period
   * tasks for a given period
   * tasks for the period, next to a given period
+* user can use extended search servise that must have several filter options, that can be used together in one search
+  * search by one or several main or special completion states
+  * search by one or several main or special external execution states
+  * search by one or several main internal execution states
+  * search by one time range
+  * search by one ore several contexts
+  * search by one or several main or/and special metrics
   
 

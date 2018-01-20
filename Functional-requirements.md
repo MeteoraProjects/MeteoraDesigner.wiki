@@ -1,6 +1,12 @@
 ## Mandatory requirements
+### System requirements
 * web application
+
+### Business requirements
 * authentification and autorization
+* administrator and user roles
+
+### User requirements
 * ability to create/read/update/delete tasks
 * task must have description and planned start/end timestamps
 * task can have multiple internal subtasks and multiple external tasks
@@ -16,3 +22,28 @@
 * task can have special custom metrics
 * task can have multiple contexts
 * context can have multiple internal contexts and multiple external contexts
+* user can find the tasks sorted by start timestamp
+  * yesterday's tasks
+  * today's tasks
+  * tomorrow's tasks
+  * last week's tasks
+  * current week's tasks
+  * next week's tasks
+  * last month's tasks
+  * current month's tasks
+  * next month's tasks
+  * last quarter's tasks
+  * current quarter's tasks
+  * next quarter's tasks
+  * last year's tasks
+  * current year's tasks
+  * next year's tasks
+  * last five-year's tasks
+  * current five-year's tasks
+  * next five-year's tasks
+  * tasks for all the time
+  * tasks for the period, previous a given period
+  * tasks for a given period
+  * tasks for the period, next to a given period
+  
+

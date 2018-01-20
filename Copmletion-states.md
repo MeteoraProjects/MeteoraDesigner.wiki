@@ -7,7 +7,7 @@
     * always unique (fields set is unique)
     * progress must be equal to zero
   * enabled
-    * any task, prepared for task
+    * any task, prepared for execution
     * progress must be equal to zero
   * active (any used task with progress from zero till the 99,(9) percent)
     * any started task, active in the current moment
@@ -15,6 +15,7 @@
   * freezed (any used task with progress from zero till the 99,(9) percent, that is blocked by user)
     * any started task, blocked in the current moment by user
     * progress must be from zero till the 99,(9) percent
+    * progress changing is blocked (except the case if one of force inherited states is exists)
   * completed (any used task with progress 100 %)
     * any successfully completed task
     * progress must be equal to 100 percent
@@ -36,7 +37,7 @@
   * the progress of the task and all internal tasks must be less than 100%
   * optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
-  * the progress of the task and all internal tasks must be equal to 100 (except the cases for non-strict execution state owners, where )
+  * the progress of the task and all internal tasks must be equal to 100, automatical check (except the cases for non-strict execution state owners, where even after completions status internal tasks can be still freezed and have progress lesser than 100%)
   * optional - logging the changing state
 
 ## Inherited completion states description

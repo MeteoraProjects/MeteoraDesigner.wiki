@@ -74,11 +74,9 @@
          * freezedBy
 * pointed completion states are
   * freezedBy
-    * this state is created for the relative types that is listed below (relatives of any freezed task), that are not finished and not strict, describing that the relatives are blocked by the freezed task
-      * internal      
-      * external
-      * children
-      * parents
+    * the freezedBy state can be applied for not finished
+      * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
+      * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursievly all their relatives with srtict internal execution state)
     * progress can by from zero to 99,(9)%
     * progress changing is blocked (except the case if state forciblyUnlockedBy or forciblyUnlocked is exist)
  * forciblyUnlockedBy and forciblyUnlocked states
@@ -94,7 +92,7 @@
 * to freezedBy state can be added to any task
   * the freezedBy state can be applied for not finished
     * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
-    * external relatives for freezedBy task with strict internal execution state
+    * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursievly all their relatives with srtict internal execution state)
   * when task is freezedBy the progress is blocked
   * optional - logging the changing state
 * to forciblyUnlockedBy state can be added to any task

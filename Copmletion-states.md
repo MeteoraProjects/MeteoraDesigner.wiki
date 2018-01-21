@@ -35,21 +35,24 @@
     * when user creating draft task the progress of the task is automatically setting to zero
     * when user creating the draft from existing task or from draft
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
-      * user have the option to save the existing/draft internal subtasks or the clones
-      * user have the option to forsibly switch the existing/draft task's internal subtask's states to disabled
+      * user have the option to save the existing/draft internal subtasks (and recursievly subtask's internal relatives) or the clones
+      * user have the option to forsibly switch the existing/draft task's internal subtask's (and recursievly subtask's internal relatives) states to disabled
   * (preCondition2.1()) must check that all fields set is unique
-  * (preCondition2.2()) must verify tasks progress is zero
+  * (preCondition2.2()) must verify task's progress is zero
   * (preCondition2.3()) must verify that the user's tasks have no cycles (//TODO more effective) 
   * (preCondition2.4()) and renew all pointed completion states for the user's tasks (//TODO more effective)
-  * optional - logging the changing state
+  * (preCondition2.5()) optional - logging the changing state
 * to enabled state is possible from any other state
   * (trigger_setSelfComplitionStateEnabled)
     * the progress of the task is automatically setting to zero
     * when user creating new task from existing task or from draft
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
-      * user have the option to save the existing/draft internal subtasks or the clones
-      * user have the option to forsibly switch the existing/draft task's internal subtask's states to enabled
-  * optional - logging the changing state
+      * user have the option to save the existing/draft internal subtasks (and recursievly subtask's internal relatives) or the clones
+      * user have the option to forsibly switch the existing/draft task's internal subtask's  (and recursievly subtask's internal relatives) states to enabled
+  * (preCondition2.2()) must verify task's (or recursivly progress is zero
+  * (preCondition2.3()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.4()) and renew all pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.5()) optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
   * the progress of the task must be less than 100%
   * optional - logging the changing state

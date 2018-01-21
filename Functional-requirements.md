@@ -12,14 +12,14 @@
 * if the completion timestamp is less, than the current time, user must recieve the notice 
 * task can have multiple internal subtasks and multiple external tasks
 * task can have multiple parent tasks and multiple children tasks
-* task can have five self [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
+* task can have five [self completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
   * disabled
   * enabled
   * active
   * freezed
   * completed
 * task must have one and only self completion state at any moment
-* task can have [inherited completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
+* task can have [inherited completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#inheritedCompletionStates)
   * freezedBy
   * forciblyUnlockedBy
   * forciblyUnlocked

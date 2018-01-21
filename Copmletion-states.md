@@ -81,10 +81,10 @@
  * forciblyUnlockedBy and forciblyUnlocked states
    * interchangeable states, at one moment can be only one state
      * forciblyUnlockedBy
-       * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for the unlocking task only
+       * this state is for tasks that have freezedBy point completion status, describing that task (or multiple tasks) exist, so task's (that is freezedBy) self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
        * progress can by from zero to 100%
      * forciblyUnlocked
-       * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for all tasks
+       * this state is for tasks that have freezedBy point completion status, describing any task can change self completion state and progress of the freezedBy task (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
        * progress can by from zero to 100%
 
 ## Switching between the pointed task's states (basic rules)

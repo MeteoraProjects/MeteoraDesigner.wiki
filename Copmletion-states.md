@@ -58,16 +58,16 @@
   * progress of the task and it's internal tasks can be any value
   * optional - logging the changing state
 
-## <a name="inheritedCompletionStates">Inherited completion states description</a>
-* inherited completion core semantics 
-    * describing the inherited conditions in the context of the completion
-    * a task can have none, one or two inherited completion states at any moment
-    * inherited completion states priority
-      * inherited completion states have higher priority, than self completion states
-      * inherited completion states priority in the descending order
+## <a name="pointedCompletionStates">Pointed completion states description</a>
+* pointed completion core semantics 
+    * describing the pointed conditions in the context of the completion
+    * a task can have none, one or two pointed completion states at any moment
+    * pointed completion states priority
+      * pointed completion states have higher priority, than self completion states
+      * pointed completion states priority in the descending order
          * forciblyUnlockedBy and forciblyUnlocked
          * freezedBy
-* inherited completion states are
+* pointed completion states are
   * freezedBy
     * state for internal (not finished) and external (not finished), children (not finished) tasks of the freezed task
     * progress can by from zero to 99,(9)%
@@ -81,7 +81,7 @@
        * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for all tasks
        * progress can by from zero to 100%
 
-## Switching between the inherited task's states (basic rules)
+## Switching between the pointed task's states (basic rules)
 * to freezedBy state can be added to any task
   * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task
   * when task is freezedBy the progress is blocked

@@ -47,9 +47,9 @@
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
       * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones
       * user have the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled
-  * (preCondition1.1()) M - check that all fields set is unique
-  * (preCondition1.2()) M  - in case of the choozen option, verify task's with internal relatives and recursively subtask's internal relatives) safe completion state is disabled
-  * (preCondition1.3()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (postCondition1.1()) M - check that all fields set is unique
+  * (postCondition1.2()) M  - in case of the choozen option, verify task's with internal relatives and recursively subtask's internal relatives) safe completion state is disabled
+  * (postCondition1.3()) M - verify that the user's tasks have no cycles (//TODO more effective) 
   * (postCondition1.4()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition1.5()) M - logging the changing state
 * to enabled state is possible from any other state

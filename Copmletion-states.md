@@ -50,7 +50,7 @@
   * (preCondition2.1()) must check that all fields set is unique
   * (preCondition2.2()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) safe completion state is disabled
   * (preCondition2.3()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.4()) and renew pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) optional - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.5()) optional - logging the changing state
 * to enabled state is possible from any other state
   * (trigger_setSelfComplitionStateEnabled)
@@ -61,7 +61,7 @@
       * user have the option to forsibly switch the existing/draft task's internal subtask's  (and recursievly subtask's internal relatives) states to enabled
   * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is enabled 
   * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) and renew pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.3()) optional - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.4()) optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
   * the progress of the task must be less than 100%

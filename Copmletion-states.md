@@ -8,6 +8,7 @@
     * always unique (fields set is unique)
     * progress must be equal to zero
   * enabled
+    * initial state for all new tasks
     * any task, prepared for execution
     * internal tasks can have any states and progresses
     * progress must be equal to zero
@@ -42,8 +43,8 @@
   * (preCondition2.4()) and renew all pointed completion states for the user's tasks (//TODO more effective)
   * optional - logging the changing state
 * to enabled state is possible from any other state
-  * (G2) 
-  * the progress of the task and all internal tasks is automatically setting to zero
+  * (trigger_setSelfComplitionStateEnabled)
+  * the progress of the task is automatically setting to zero
   * when user creating new task the state is automatically setting to enabled
   * when user creating new task from existing task or from draft
     * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero

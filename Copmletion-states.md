@@ -71,7 +71,7 @@
          * freezedBy
 * pointed completion states are
   * freezedBy
-    * state for freezed task's not finished and strict
+    * this state is created for the relative types that is listed below (relatives of any freezed task), that are not finished and not strict, describing that the relatives are blocked by the freezed task
       * internal      
       * external
       * children

@@ -17,12 +17,13 @@
   * enabled
   * active
   * freezed
+  * freezedWithForsiblyUnlockedRelatives
+  * freezedWithForsiblyUnlockedByRelatives
   * completed
+  * tentative
 * task must have one and only self completion state at any moment
-* task can have [pointed completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#pointedCompletionStates)
+* task can have [pointed completion state](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#pointedCompletionStates)
   * freezedBy
-  * forciblyUnlockedBy
-  * forciblyUnlocked
 * task can have eight internal execution states
   * serial
   * serial strict

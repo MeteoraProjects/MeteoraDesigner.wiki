@@ -1,7 +1,6 @@
 ## Self completion states description
 * completion states core semantic
    * describing a task's self conditions in the context of the completeon stage
-   * a task's completion state is not equal to the internal tasks cumulative completion state
    * a task must have one and only self completion state at any moment
 * self completeon states are
   * disabled
@@ -29,7 +28,7 @@
     * any task that is completed with non-strict internal execution state, but the internal subtask (after the completion of the master task) is switched to active or enabled self completion state 
     * progress can be any percent
 
-## Switching between the self task's states basic rules
+## Switching between the self task's states (basic rules)
 * to disabled state is possible from any other state
   * checking that fields set is unique
   * when user creating draft task the progress of the task is automatically setting to zero
@@ -62,17 +61,23 @@
 ## Inherited completion states description
 * inherited completion core semantics 
     * describing the inherited conditions in the context of the completion
-    * a task's inherited completion state is not equal to the internal tasks cumulative inherited completion state
-    * a task can have multiple inherited completion state at any moment
+    * a task can have two inherited completion states at any moment
     * inherited completion states priority
       * inherited completion states have higher priority, than self completion states
       * inherited completion states priority in the descending order
-         * forciblyUnlockedBy
-         * forciblyUnlocked
+         * forciblyUnlockedBy and forciblyUnlocked
          * freezedBy
 * inherited completion states are
   * freezedBy
-    * state for internal (not finished) and external (not finished), parent (not finished) tasks of the freezed task
+    * state for internal (not finished) and external (not finished), children (not finished) tasks of the freezed task
     * progress can by from zero to 99,(9)%
-    * progress changing is blocked (except the case if one of force inherited states is exists)
-## 
+    * progress changing is blocked (except the case if state forciblyUnlockedBy or forciblyUnlocked is exist)
+ * forciblyUnlockedBy and forciblyUnlocked states
+   * interchangeable states, at one moment can be only one state
+     * forciblyUnlockedBy
+       * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for the unlocking task only
+       * progress can by from zero to 100%
+     * forciblyUnlocked
+       * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for all tasks
+       * progress can by from zero to 100%
+ 

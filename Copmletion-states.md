@@ -1,7 +1,9 @@
 ## Self completion states description
-* description - describing the task's self conditions in the context of the completeon stage
-* mandatory - task must have one and only self completion state at any moment
-* list - self completeon states are
+* completion states core semantic
+   * describing a task's self conditions in the context of the completeon stage
+   * a task's completion state is not equal to the internal tasks cumulative completion state
+   * a task must have one and only self completion state at any moment
+* self completeon states are
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
@@ -24,7 +26,7 @@
     * internal tasks must be completed (except the cases, when the task has non-strict internal execution state, then completed and freezed states are permitted)
     * progress must be equal to 100 percent
   * tentative
-    * any task that is completed with non-strict internal execution state, but the internal subtask is switched to active or enabled self completion state 
+    * any task that is completed with non-strict internal execution state, but the internal subtask (after the completion of the master task) is switched to active or enabled self completion state 
     * progress can be any percent
 
 ## Switching between the self task's states basic rules
@@ -33,10 +35,16 @@
   * when user creating draft task the progress of the task is automatically setting to zero
   * when user creating the draft from existing task
     * the clone of the existing task is creating and the clone's progress is automatically setting to zero
+    * user have the option to save the existing internal subtask or the clones
+    * user have the option to switch the internal subtask's states to zero
   * optional - logging the changing state
 * to enabled state is possible from any other state
   * the progress of the task and all internal tasks is automatically setting to zero
   * when user creating new task the state is automatically setting to enabled
+  * when user creating new task from existing task or from draft
+    * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
+    * user have the option to save the existing/draft internal subtask or the clones
+    * user have the option to switch the existing/draft task's internal subtask's states to zero
   * optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
   * the progress of the task must be less than 100%
@@ -46,6 +54,9 @@
   * optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
   * the progress of the task and all internal tasks must be equal to 100, automatical check (except the cases for non-strict execution state owners, when even after completions status internal tasks can be still freezed and have progress lesser than 100%)
+  * optional - logging the changing state
+* to tentative state is possible from completed state
+  * progress of the task and it's internal tasks can be any value
   * optional - logging the changing state
 
 ## Inherited completion states description

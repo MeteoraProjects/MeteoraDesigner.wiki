@@ -81,12 +81,19 @@
 * to freezedWithForciblyUnlockedBy
   * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedBy)
     * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
-    * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
-    * optional - logging the changing state
+    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to StateFreezedWithForciblyUnlockedBy
+  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is FreezedWithForciblyUnlockedBy
+  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) optional - logging the changing state
 * to freezedWithforciblyUnlocked state
-  * the progress of the task must be lesser than 100%
+  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlocked)
   * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
-  * optional - logging the changing state
+    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to StateFreezedWithForciblyUnlocked
+  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is FreezedWithForciblyUnlocked
+  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
   * the progress of the task and all internal tasks must be equal to 100, automatical check (except the cases for non-strict execution state owners, when even after completions status internal tasks can be still freezed and have progress lesser than 100%)
   * optional - logging the changing state

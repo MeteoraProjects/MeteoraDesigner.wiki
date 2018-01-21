@@ -43,54 +43,56 @@
 ## Switching between the self task's states (basic rules)
 * to disabled state is possible from any other state
   * (trigger_setSelfComplitionStateDisabled)
-    * when user creating draft task the progress of the task
     * when user creating the draft from existing task or from draft
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
       * user have the option to save the existing/draft internal subtasks (and recursievly subtask's internal relatives) or the clones
       * user have the option to forsibly switch the existing/draft task's internal subtask's (and recursievly subtask's internal relatives) states to disabled
   * (preCondition2.1()) M - check that all fields set is unique
-  * (preCondition2.2()) M verify task's with internal relatives and recursievly subtask's internal relatives) safe completion state is disabled
+  * (preCondition2.2()) M  - in case of the choozen option, verify task's with internal relatives and recursievly subtask's internal relatives) safe completion state is disabled
   * (preCondition2.3()) M - verify that the user's tasks have no cycles (//TODO more effective) 
   * (preCondition2.4()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.5()) M - logging the changing state
 * to enabled state is possible from any other state
   * (trigger_setSelfComplitionStateEnabled)
-    * the progress of the task is automatically setting to zero
     * when user creating new task from existing task or from draft
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
       * user have the option to save the existing/draft internal subtasks (and recursievly subtask's internal relatives) or the clones
       * user have the option to forsibly switch the existing/draft task's internal subtask's  (and recursievly subtask's internal relatives) states to enabled
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is enabled 
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
-* to active state is possible from enabled freezed, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
+  * (preCondition2.1()) M - in case of the choozen option (previouse sentence), verify task's with internal relatives and recursievly subtask's internal relatives self completion state is enabled 
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
+* to active state is possible from enabled, freezed, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
+  * (preCondition2.1()) M - verify, that the task's state is one of the list - enabled, freezed, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
   * (trigger_setSelfComplitionStateActive)
     * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to active
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is active 
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
+  * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is active 
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
 * to freezed state is possible from enabled, active, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
+  * (preCondition2.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
   * (trigger_setSelfComplitionStateFreezed)
     * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to freezed
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is freezed
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
+  * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is freezed
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
 * to freezedWithForciblyUnlockedBy is possible from enabled, active, FreezedWithForciblyUnlocked, freezed, completed
+  * (preCondition2.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlocked, freezed, completed
   * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedBy)
     * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
     * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to StateFreezedWithForciblyUnlockedBy
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is FreezedWithForciblyUnlockedBy
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
+  * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is FreezedWithForciblyUnlockedBy
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
 * to freezedWithforciblyUnlocked state is possible from enabled, active, FreezedWithForciblyUnlockedBy, freezed, completed
+  * (preCondition2.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedBy, freezed, completed
   * (trigger_setSelfComplitionStateFreezedWithForciblyUnlocked)
     * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
     * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to StateFreezedWithForciblyUnlocked
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is FreezedWithForciblyUnlocked
+  * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is FreezedWithForciblyUnlocked
   * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
   * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.4()) optional - logging the changing state

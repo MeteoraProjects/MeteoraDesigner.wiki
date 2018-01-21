@@ -74,9 +74,9 @@
   * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
   * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
   * optional - logging the changing state
-* to forciblyUnlocked state can be added to any task
-  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
-  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy)
+* to freezedWithforciblyUnlocked state
+  * the progress of the task must be lesser than 100%
+  * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
   * optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
   * the progress of the task and all internal tasks must be equal to 100, automatical check (except the cases for non-strict execution state owners, when even after completions status internal tasks can be still freezed and have progress lesser than 100%)

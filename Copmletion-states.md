@@ -60,9 +60,17 @@
   * optional - logging the changing state
 
 ## Inherited completion states description
-* description - describing the inherited conditions in the context of the completion 
-* optional - task can have multiple inherited completion state at any moment
-* list - inherited completeon states are
+* inherited completion core semantics 
+    * describing the inherited conditions in the context of the completion
+    * a task's inherited completion state is not equal to the internal tasks cumulative inherited completion state
+    * inherited completion states priority
+      * inherited completion states have higher priority, than self completion states
+      * inherited completion states priority in the descending order
+        * 
+    
+    * a task can have multiple inherited completion state at any moment
+    * forciblyEnabled and forciblyActive states are interchangeable
+* inherited completion states are
   * freezedBy
     * state for tasks that are drafts
     * always unique (fields set is unique)

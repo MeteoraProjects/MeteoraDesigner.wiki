@@ -38,6 +38,7 @@
     * user have the option to forsibly switch the existing/draft task's internal subtask's states to disabled
   * optional - logging the changing state
 * to enabled state is possible from any other state
+  * (G2) 
   * the progress of the task and all internal tasks is automatically setting to zero
   * when user creating new task the state is automatically setting to enabled
   * when user creating new task from existing task or from draft

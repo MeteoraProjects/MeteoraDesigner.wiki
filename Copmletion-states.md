@@ -20,7 +20,7 @@
     * any started task, blocked in the current moment by user
     * internal tasks can have any states and progresses
     * progress must be from zero till the 99,(9) percent
-    * progress changing is blocked (except the case if one of force inherited states is exists)
+    * progress changing is blocked
   * completed
     * any successfully completed task
     * internal tasks must be completed (except the cases, when the task has non-strict internal execution state, then completed and freezed states are permitted)
@@ -63,16 +63,16 @@
 * inherited completion core semantics 
     * describing the inherited conditions in the context of the completion
     * a task's inherited completion state is not equal to the internal tasks cumulative inherited completion state
+    * a task can have multiple inherited completion state at any moment
     * inherited completion states priority
       * inherited completion states have higher priority, than self completion states
       * inherited completion states priority in the descending order
-        * 
-    
-    * a task can have multiple inherited completion state at any moment
-    * forciblyEnabled and forciblyActive states are interchangeable
+         * forciblyUnlockedBy
+         * forciblyUnlocked
+         * freezedBy
 * inherited completion states are
   * freezedBy
-    * state for tasks that are drafts
-    * always unique (fields set is unique)
-    * progress must be equal to zero
+    * state for internal (not finished) and external (not finished), parent (not finished) tasks of the freezed task
+    * progress can by from zero to 99,(9)%
+    * progress changing is blocked (except the case if one of force inherited states is exists)
 ## 

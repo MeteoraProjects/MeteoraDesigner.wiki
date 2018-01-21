@@ -93,20 +93,22 @@
     * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
     * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to StateFreezedWithForciblyUnlocked
   * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is FreezedWithForciblyUnlocked
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
 * to completed state is possible from enabled, active, freezed, FreezedWithForciblyUnlocked, FreezedWithForciblyUnlockedBy states
+  * (preCondition2.1()) M - verify, that the task's state is one of the list - enabled, active, freezed, FreezedWithForciblyUnlocked, FreezedWithForciblyUnlockedBy
   * (trigger_setSelfComplitionStateComplited)
-    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to complited
-  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is completed
-  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) O - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.4()) optional - logging the changing state
+    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to completed
+  * (preCondition2.1()) M - verify task's internal relatives and recursievly subtask's internal relatives self completion state is completed
+  * (preCondition2.2()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) M - logging the changing state
 * to tentative state is possible from completed state
+  * (preCondition2.1()) M - verify, that the task's state is completed
   * (trigger_setSelfComplitionStateTentative)
     * automatically changing the state of the internal task, that belongs to apreviously compteled task (for example, in the case of using one of non-strict internal execution states)
-  * (preCondition2.1()) O - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.1()) M - verify that the user's tasks have no cycles (//TODO more effective) 
   * (preCondition2.2()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.3()) M - logging the changing state
 

@@ -21,7 +21,17 @@
     * internal tasks can have any states and progresses
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
-  * completed
+  * freezedWithForciblyUnlockedRelatives
+    * this state is for freezed tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
+    * internal tasks can have any states and progresses
+    * progress can by from zero to 99,(9)%
+    * progress changing is blocked
+  * freezedWithForciblyUnlockedRelativesBy
+    * this state is for freezed tasks, describes that at al least one task (or multiple tasks) exist, such that freezedBy task's self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
+    //TODO
+    * progress can by from zero to 99,(9)%
+    * progress changing is blocked
+* completed
     * any successfully completed task
     * internal tasks must be completed (except the cases, when the task has non-strict internal execution state, then completed and freezed states are permitted)
     * progress must be equal to 100 percent

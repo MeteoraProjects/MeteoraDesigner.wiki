@@ -33,7 +33,7 @@
   * mono
   * mono strict
 * task must have one and only internal execution state at any moment
-* task can have nine external execution states
+* (optional) task can have nine external execution states
   * serial
   * serial strict
   * concurrent
@@ -43,7 +43,7 @@
   * mono
   * mono strict
   * any
-* task must have one and only external execution state at any moment
+* (optional+) task must have one and only external execution state at any moment
 * task can have three basic metrics
   * importance
   * urgency

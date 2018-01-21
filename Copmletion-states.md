@@ -40,7 +40,7 @@
     * any task that is completed with non-strict internal execution state, but the internal subtask (after the completion of the master task) is switched to active or enabled self completion state 
     * progress can be any percent
 
-## Switching between the self task's states (basic rules)
+## <a name="transitionsSelfCompletionStates">Transitions of self completion states</a>
 * to disabled state is possible from any other state
   * (trigger_setSelfComplitionStateDisabled)
     * when user creating the draft from existing task or from draft

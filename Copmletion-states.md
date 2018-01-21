@@ -82,7 +82,7 @@
  * forciblyUnlockedBy and forciblyUnlocked states
    * interchangeable states, at one moment can be only one state
      * forciblyUnlockedBy
-       * this state is for tasks that have freezedBy point completion status, describing that task (or multiple tasks) exist, so task's (that is freezedBy) self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
+       * this state is for tasks that have freezedBy point completion status, describing that task (or multiple tasks) exist, so freezedBy task's self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
        * progress can by from zero to 100%
      * forciblyUnlocked
        * this state is for tasks that have freezedBy point completion status, describing any task can change self completion state and progress of the freezedBy task (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)

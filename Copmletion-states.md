@@ -94,7 +94,7 @@
 * to freezedBy state can be added to any task
   * the freezedBy state can be applied for
     * internal relatives of freezed task (for not finished, any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
-    * all other relatives (external, children, parents) of the freezed task with strict internal
+    * external relatives for freezedBy task with strict internal execution state
   * when task is freezedBy the progress is blocked
   * optional - logging the changing state
 * to forciblyUnlockedBy state can be added to any task

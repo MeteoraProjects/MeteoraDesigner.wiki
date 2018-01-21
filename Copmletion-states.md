@@ -92,7 +92,9 @@
 
 ## Switching between the pointed task's states (basic rules)
 * to freezedBy state can be added to any task
-  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task
+  * the freezedBy state can be applied for
+    * internal relatives of freezed task (for not finished, any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
+    * all other relatives (external, children, parents) of the freezed task with strict internal
   * when task is freezedBy the progress is blocked
   * optional - logging the changing state
 * to forciblyUnlockedBy state can be added to any task

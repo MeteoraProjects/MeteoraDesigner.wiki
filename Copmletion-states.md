@@ -92,6 +92,6 @@
   * optional - logging the changing state
 * to forciblyUnlocked state can be added to any task
   * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
-  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy
+  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy)
   * optional - logging the changing state
  

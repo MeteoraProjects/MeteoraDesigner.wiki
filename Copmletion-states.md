@@ -71,7 +71,11 @@
          * freezedBy
 * pointed completion states are
   * freezedBy
-    * state for internal (not finished) and external (not finished), children (not finished) tasks of the freezed task
+    * state for freezed task's not finished and strict
+      * internal      
+      * external
+      * children
+      * parents
     * progress can by from zero to 99,(9)%
     * progress changing is blocked (except the case if state forciblyUnlockedBy or forciblyUnlocked is exist)
  * forciblyUnlockedBy and forciblyUnlocked states

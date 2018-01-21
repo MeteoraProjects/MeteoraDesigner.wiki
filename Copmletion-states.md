@@ -69,6 +69,15 @@
 * to freezed state is possible from enabled, active and completed states
   * the progress of the task must be less than 100%
   * optional - logging the changing state
+* to freezedWithForciblyUnlockedBy
+  * the progress of the task must be lesser than 100%
+  * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
+  * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
+  * optional - logging the changing state
+* to forciblyUnlocked state can be added to any task
+  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
+  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy)
+  * optional - logging the changing state
 * to completed state is possible from enabled, active and freezed states
   * the progress of the task and all internal tasks must be equal to 100, automatical check (except the cases for non-strict execution state owners, when even after completions status internal tasks can be still freezed and have progress lesser than 100%)
   * optional - logging the changing state
@@ -98,13 +107,5 @@
     * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
     * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursievly all their relatives with srtict internal execution state)
   * when task is freezedBy the progress is blocked
-  * optional - logging the changing state
-* to forciblyUnlockedBy state can be added to any task
-  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
-  * only the unlocking task can change the state and progress of the freezedBy tasks
-  * optional - logging the changing state
-* to forciblyUnlocked state can be added to any task
-  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
-  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy)
   * optional - logging the changing state
  

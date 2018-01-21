@@ -43,16 +43,16 @@
 ## Switching between the self task's states (basic rules)
 * to disabled state is possible from any other state
   * (trigger_setSelfComplitionStateDisabled)
-    * when user creating draft task the progress of the task is automatically setting to zero
+    * when user creating draft task the progress of the task
     * when user creating the draft from existing task or from draft
       * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
       * user have the option to save the existing/draft internal subtasks (and recursievly subtask's internal relatives) or the clones
       * user have the option to forsibly switch the existing/draft task's internal subtask's (and recursievly subtask's internal relatives) states to disabled
-  * (preCondition2.1()) must check that all fields set is unique
-  * (preCondition2.2()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) safe completion state is disabled
-  * (preCondition2.3()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.4()) optional - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (preCondition2.5()) optional - logging the changing state
+  * (preCondition2.1()) M - check that all fields set is unique
+  * (preCondition2.2()) M verify task's with internal relatives and recursievly subtask's internal relatives) safe completion state is disabled
+  * (preCondition2.3()) M - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.4()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.5()) M - logging the changing state
 * to enabled state is possible from any other state
   * (trigger_setSelfComplitionStateEnabled)
     * the progress of the task is automatically setting to zero
@@ -104,7 +104,7 @@
 * to tentative state is possible from completed state
   * (trigger_setSelfComplitionStateTentative)
     * automatically changing the state of the internal task, that belongs to apreviously compteled task (for example, in the case of using one of non-strict internal execution states)
-  * (preCondition2.1()) O - must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.1()) O - verify that the user's tasks have no cycles (//TODO more effective) 
   * (preCondition2.2()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.3()) M - logging the changing state
 

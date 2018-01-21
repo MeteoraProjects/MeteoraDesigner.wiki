@@ -69,11 +69,10 @@
 ## <a name="pointedCompletionStates">Pointed completion states description</a>
 * pointed completion core semantics 
     * describing the pointed conditions in the context of the completion
-    * a task can have none, one or two pointed completion states at any moment
+    * (optional) a task can have multiple pointed completion states at any moment
     * pointed completion states priority
       * pointed completion states have higher priority, than self completion states
-      * pointed completion states priority in the descending order
-         * forciblyUnlockedBy and forciblyUnlocked
+      * pointed completion states priority in the descending order (right now only one exists)
          * freezedBy
 * pointed completion states are
   * freezedBy
@@ -82,14 +81,7 @@
       * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursievly all their relatives with srtict internal execution state)
     * progress can by from zero to 99,(9)%
     * progress changing is blocked (except the case if state forciblyUnlockedBy or forciblyUnlocked is exist)
- * forciblyUnlockedBy and forciblyUnlocked states
-   * interchangeable states, at one moment can be only one state
-     * forciblyUnlockedBy
-       * this state is for tasks that have freezedBy point completion status, describing that task (or multiple tasks) exist, so freezedBy task's self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
-       * progress can by from zero to 100%
-     * forciblyUnlocked
-       * this state is for tasks that have freezedBy point completion status, describing any task can change self completion state and progress of the freezedBy task (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
-       * progress can by from zero to 100%
+
 
 ## Switching between the pointed task's states (basic rules)
 * to freezedBy state can be added to any task

@@ -61,7 +61,7 @@
 ## Inherited completion states description
 * inherited completion core semantics 
     * describing the inherited conditions in the context of the completion
-    * a task can have two inherited completion states at any moment
+    * a task can have none, one or two inherited completion states at any moment
     * inherited completion states priority
       * inherited completion states have higher priority, than self completion states
       * inherited completion states priority in the descending order
@@ -80,4 +80,18 @@
      * forciblyUnlocked
        * the state for internal (not finished), external (not finished), children (not finished) tasks (with freezedBy status) of the freezed task, the state unlockes the freezedBy task for all tasks
        * progress can by from zero to 100%
+
+## Switching between the inherited task's states (basic rules)
+* to freezedBy state can be added to any task
+  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task
+  * when task is freezedBy the progress is blocked
+  * optional - logging the changing state
+* to forciblyUnlockedBy state can be added to any task
+  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
+  * only the unlocking task can change the state and progress of the freezedBy tasks
+  * optional - logging the changing state
+* to forciblyUnlocked state can be added to any task
+  * the state can be applied for internal (not finished), external (not finished), children (not finished) of the freezed task only in the case, if the task to unlock has freezedBy state
+  * any task can change the state and progress of the freezedBy tasks (of course, if it doesn't break execution states policy
+  * optional - logging the changing state
  

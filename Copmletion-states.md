@@ -58,7 +58,7 @@
   * progress of the task and it's internal tasks can be any value
   * optional - logging the changing state
 
-## Inherited completion states description
+## <a name="inheritedCompletionStates">Inherited completion states description</a>
 * inherited completion core semantics 
     * describing the inherited conditions in the context of the completion
     * a task can have none, one or two inherited completion states at any moment

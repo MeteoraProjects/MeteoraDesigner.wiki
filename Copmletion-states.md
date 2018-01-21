@@ -28,6 +28,7 @@
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelativesBy
     * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
+    * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
     * internal tasks can have any states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
@@ -61,19 +62,27 @@
       * user have the option to forsibly switch the existing/draft task's internal subtask's  (and recursievly subtask's internal relatives) states to enabled
   * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is enabled 
   * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (preCondition2.3()) optional - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (preCondition2.4()) optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
-  * the progress of the task must be less than 100%
-  * optional - logging the changing state
+  * (trigger_setSelfComplitionStateActive)
+    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to active
+  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is active 
+  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) optional - logging the changing state
 * to freezed state is possible from enabled, active and completed states
-  * the progress of the task must be less than 100%
-  * optional - logging the changing state
+  * (trigger_setSelfComplitionStateFreezed)
+    * user have the option to forsibly switch task's internal subtask's (and recursievly subtask's internal relatives) states to freezed
+  * (preCondition2.1()) must verify task's (or task's with internal relatives and recursievly subtask's internal relatives) self completion state is freezed
+  * (preCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.3()) verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (preCondition2.4()) optional - logging the changing state
 * to freezedWithForciblyUnlockedBy
-  * the progress of the task must be lesser than 100%
-  * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
-  * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
-  * optional - logging the changing state
+  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedBy)
+    * adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attemp to change state/any freezedBy condition the application authentificates the caller task and autorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
+    * only those unlocking task/tasks can change the state and progress of the freezedBy task who is/are the unlocking task/tasks that registered as unlocker/unlockers for every freezedWithForciblyUnlockedBy's task, constituents the target freezedBy task
+    * optional - logging the changing state
 * to freezedWithforciblyUnlocked state
   * the progress of the task must be lesser than 100%
   * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks

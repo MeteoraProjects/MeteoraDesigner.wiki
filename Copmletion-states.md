@@ -22,13 +22,13 @@
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelatives
-    * this state is for freezed tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
+    * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
     * internal tasks can have any states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelativesBy
-    * this state is for freezed tasks, describes that at al least one task (or multiple tasks) exist, such that freezedBy task's self completion state and progress can be changed exclusively by unlockers (except the case, if the freezedBy task is freezed, then the common internal execution states rules is acting)
-    //TODO
+    * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
+    * internal tasks can have any states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
 * completed
@@ -88,10 +88,9 @@
   * freezedBy
     * the freezedBy state can be applied for not finished
       * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
-      * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursievly all their relatives with srtict internal execution state)
+      * external relatives for freezedBy task (with strict internal execution state) and their (external relatives) external, parent, children tasks and recursievly for all their relatives with srtict internal execution state
     * progress can by from zero to 99,(9)%
-    * progress changing is blocked (except the case if state forciblyUnlockedBy or forciblyUnlocked is exist)
-
+    * changing the state or progress changing is impossible (except the case if freezedWithForciblyUnlockedBy's state of the blocked task)
 
 ## Switching between the pointed task's states (basic rules)
 * to freezedBy state can be added to any task

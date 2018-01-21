@@ -19,7 +19,7 @@
   * freezed
   * completed
 * task must have one and only self completion state at any moment
-* task can have inherited completion states[inherited completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
+* task can have [inherited completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
   * freezedBy
   * forciblyUnlockedBy
   * forciblyUnlocked

@@ -32,7 +32,7 @@
     * internal tasks can have any states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
-* completed
+  * completed
     * any successfully completed task
     * internal tasks must be completed (except the cases, when the task has non-strict internal execution state, then completed and freezed states are permitted)
     * progress must be equal to 100 percent

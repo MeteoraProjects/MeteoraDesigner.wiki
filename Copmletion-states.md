@@ -30,15 +30,16 @@
 
 ## Switching between the self task's states (basic rules)
 * to disabled state is possible from any other state
-  * (preCondition1()) must check that all fields set is unique
-  * when user creating draft task the progress of the task is automatically setting to zero
-  * when user creating the draft from existing task or from draft
-    * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
-    * user have the option to save the existing/draft internal subtasks or the clones
-    * user have the option to forsibly switch the existing/draft task's internal subtask's states to disabled
-  * (postCondition2.1()) must verify tasks progress is zero
-  * (postCondition2.2()) must verify that the user's tasks have no cycles (//TODO more effective) 
-  * (postCondition2.3())and renew all pointed completion states for the user's tasks (//TODO more effective)
+  * (trigger_setSelfComplitionStateDisabled)
+    * when user creating draft task the progress of the task is automatically setting to zero
+    * when user creating the draft from existing task or from draft
+      * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
+      * user have the option to save the existing/draft internal subtasks or the clones
+      * user have the option to forsibly switch the existing/draft task's internal subtask's states to disabled
+  * (preCondition2.1()) must check that all fields set is unique
+  * (preCondition2.2()) must verify tasks progress is zero
+  * (preCondition2.3()) must verify that the user's tasks have no cycles (//TODO more effective) 
+  * (preCondition2.4()) and renew all pointed completion states for the user's tasks (//TODO more effective)
   * optional - logging the changing state
 * to enabled state is possible from any other state
   * (G2) 

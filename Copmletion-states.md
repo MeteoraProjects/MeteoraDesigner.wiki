@@ -44,12 +44,11 @@
   * optional - logging the changing state
 * to enabled state is possible from any other state
   * (trigger_setSelfComplitionStateEnabled)
-  * the progress of the task is automatically setting to zero
-  * when user creating new task the state is automatically setting to enabled
-  * when user creating new task from existing task or from draft
-    * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
-    * user have the option to save the existing/draft internal subtasks or the clones
-    * user have the option to forsibly switch the existing/draft task's internal subtask's states to enabled
+    * the progress of the task is automatically setting to zero
+    * when user creating new task from existing task or from draft
+      * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
+      * user have the option to save the existing/draft internal subtasks or the clones
+      * user have the option to forsibly switch the existing/draft task's internal subtask's states to enabled
   * optional - logging the changing state
 * to active state is possible from enabled, freezed and completed states
   * the progress of the task must be less than 100%

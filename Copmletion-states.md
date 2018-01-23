@@ -134,15 +134,15 @@
 
 ## Transitions of the pointed completion states
   * (trigger_setPointedComplitionStateFreezedBy)
-* to freezedBy state can be added to any task
-  * the freezedBy state can be applied for not finished
-    * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
-    * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)
-  * when task is freezedBy any progress is blocked
-  * optional - logging the changing state
-    * automatically changing the state of the relative tasks if one of the tasks is in "freezed" state or freezedWithUnlockedBy (except the unlockers)
-  * (postCondition9.1()) O? - verify that the user's tasks have no cycles (//TODO more effective) 
-  * (postCondition9.2()) O? - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
-  * (postCondition9.3()) M - logging the changing state
+    * check than task is not finished
+    * check that freezed by will be internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
+    * check that freezed by will be external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)
+    * automatically changing the state of the relative tasks if one of the tasks is in "freezed" state
+  * (postCondition9.1()) M check than task is not finished
+  * (postCondition9.2()) check that freezed by will be internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
+  * (postCondition9.3()) check that freezed by will be external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)
+  * (postCondition9.4()) O? - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (postCondition9.5()) O? - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (postCondition9.6()) M - logging the changing state
 
  

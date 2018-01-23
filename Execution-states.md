@@ -18,9 +18,8 @@
     * states for tasks permits any kind of execution (user may implement serial-like, concurrent-like, parallel-like, mono-like execution order for the considered task's internal tasks by himself, because it's up to user), but semantic of the name of the execution state presumes the concurrent implementation
     * concurrent internal execution states are
       * concurrent internal execution
-
-      * concurrent strict
-
+        * any of the tasks permitted for execution in sequence is freezed the considered task's execution won't be affected
+      * concurrent strict internal execution
     * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
   * parallel
   * parallel strict

@@ -9,7 +9,9 @@
 * internal execution states are
   * serial
     * serial is state for task's that internal tasks must execute only in sequence and one and only task is permitted to execution in the context of the given task at any moment (but can be the cases, when simultaneously several the subtasks of the considered tasks is executing in the contexts of other external tasks, that is owners of that subtasks, and in the context of the considered task)
+    * in case if the current task is done and the next task of the sequence to do is freezed, the application shift's the permitted task's position to the next enabled or active
   * serial strict
+    * 
   * concurrent
   * concurrent strict
   * parallel

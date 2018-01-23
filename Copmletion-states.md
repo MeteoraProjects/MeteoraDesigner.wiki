@@ -11,20 +11,21 @@
   * enabled
     * initial state for all new tasks
     * any task, prepared for execution
-    * internal tasks can have any states and progresses
+    * relatives can have any completion/execution states and progresses
     * progress must be equal to zero
   * active
     * any started task, active in the current moment
-    * internal tasks can have any states and progresses
+    * relatives can have any completion/execution states and progresses
     * progress must be from zero till the 99,(9) percent
   * freezed
     * any started task, blocked in the current moment by user
-    * internal tasks can have any states and progresses
+    * internal tasks can have any self completion/executionstates but must have pointed freezedBy status
+    * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelatives
     * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state (but this statement doesn't affect the common internal execution states rules)
-    * internal tasks can have any states and progresses
+    * relatives can have any completion/execution states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelativesBy

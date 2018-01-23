@@ -1,12 +1,13 @@
 # Internal execution states
 ## Internal execution states description
-* internal execution states core semantic
+### Internal execution states core semantic
   * internal execution states describes types of execution of any considered task in the context of order of execution of the task's internal subtasks (only adjacent internal relatives) and the way how the internal subtask's completion states can influence all other tasks (that have any relations with the considered task)
   * any task must have only one internal execution state at any moment
   * considered task with any of the internal execution states doesn't have to be unique
   * any execution state can be used simultaneously with any completion state
   * any internal task of the considered task must have one of the corresponding external tasks
-* internal execution states described below
+
+### Internal execution states full description
   * serial internal execution states
     * serial internal states are for task's that internal tasks must execute only in sequence and one and only subtask is permitted to execution for the considered task at any moment (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks)
     * serial internal execution states are
@@ -16,6 +17,7 @@
         * in case if any relative of considered is freezed (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task is getting pointed freezedBy state, and all it's progress id blocked
         * in case if any relative of considered task is freezedWithUnlocked (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict
         * in case if any relative/relatives of considered task is/are in freezedWithUnlockedBy state/states (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedBy task/tasks (!)
+
   * concurrent execution states
     * states for tasks permits any kind of execution (user may implement serial-like, concurrent-like, parallel-like, mono-like execution order for the considered task's internal tasks by himself, because it's up to user), but semantic of the name of the execution state presumes the concurrent implementation
     * concurrent internal execution states are
@@ -23,10 +25,14 @@
         * any of the tasks permitted for execution in sequence is freezed the considered task's execution won't be affected
       * concurrent strict internal execution
         * the similar to the serial-strict
+
+  * parallel internal execution states
     * parallel internal execution states are
       * parallel internal execution
       * parallel strict internal execution
         * the similar to the serial-strict
+
+  * mono internal execution states are
     * mono internal execution states are
       * mono internal execution
       * mono strict  internal execution
@@ -35,7 +41,6 @@
     * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
 
 ## Internal execution states transitions
-
 # External execution states
 ## External execution states description
 ## External execution states transitions

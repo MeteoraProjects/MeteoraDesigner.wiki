@@ -149,7 +149,7 @@
     * blocked progress can by from zero to 99,(9)%
     * any changing for the considered task is impossible (except the cases when the self completion state of the blocked task is freezedWithUnlocked or freezedWithUnclockedBy)
 
-## Transitions of the pointed completion states
+## <a name="pointedCompletionStatesTransitions">Transitions of the pointed completion states</a>
   * (trigger_setPointedComplitionStateFreezedBy)
     * triggering
       * automatically when for the relative tasks if one of the tasks is in "freezed" state

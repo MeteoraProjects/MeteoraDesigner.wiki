@@ -1,1 +1,0 @@
-[[https://github.com/MeteoraProjects/MeteoraDesigner/blob/dev/Untitled%20Diagram.png|alt=Alt]]

@@ -35,14 +35,12 @@
         * the similar to the serial-strict
 
   * mono internal execution states
-    * concept - (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks))
+    * concept - can be chosen to start any from the subtasks of the considered task and only one can be active at any moment from the considered task's context (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks))
     * mono internal execution states are
       * mono internal execution
         * similar to the concurrent internal execution (but with the difference, that only one task execution is appliable in the moment in context of the considered tasks (with exclusion, mentioned in the concept)
       * mono strict internal execution
         * the similar to the serial-strict internal execution
-
-    * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
 
 ## Internal execution states transitions
 # External execution states

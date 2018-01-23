@@ -1,3 +1,4 @@
+# Self completion states
 ## Self completion states description
 * completion states core semantic
    * describing a task's self conditions in the context of the completion stage
@@ -112,6 +113,7 @@
   * (postCondition8.2()) M - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition8.3()) M - logging the changing state
 
+# Pointed completion states
 ## <a name="pointedCompletionStates">Pointed completion states description</a>
 * pointed completion core semantics 
     * describing the pointed conditions in the context of the completion

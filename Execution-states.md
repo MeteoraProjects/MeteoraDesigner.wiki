@@ -22,13 +22,15 @@
       * concurrent internal execution
         * any of the tasks permitted for execution in sequence is freezed the considered task's execution won't be affected
       * concurrent strict internal execution
-    * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
-  * parallel
-  * parallel strict
-
-    * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
-  * mono
-  * mono strict
+        * the similar to the serial-strict
+    * parallel internal execution states are
+      * parallel internal execution
+      * parallel strict internal execution
+        * the similar to the serial-strict
+    * mono internal execution states are
+      * mono internal execution
+      * mono strict  internal execution
+        * the similar to the serial-strict
 
     * in case if any relative of considered is freezed, the application automatically setting to the current task freezedBy pointed completion state if it's not in the self completed state
 

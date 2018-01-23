@@ -5,7 +5,7 @@
   * any task must have only one internal execution state at any moment
 * internal execution states are
   * serial
-    * serial is state for task's that internal tasks must execute only in sequence, one task is permitted to execution in the context of the given task at any moment (but can be the cases, when simultaniously several the subtasks of the considered tasks is executing in the contexts of other external tasks, that is owners of that subtasks, and in the context of the considered task) 
+    * serial is state for task's that internal tasks must execute only in sequence, one task is permitted to execution in the context of the given task at any moment (but can be the cases, when simultaniously several the subtasks of the considered tasks is executing in the contexts of other external tasks, that is owners of that subtasks, and in the context of the considered task)
   * serial strict
   * concurrent
   * concurrent strict

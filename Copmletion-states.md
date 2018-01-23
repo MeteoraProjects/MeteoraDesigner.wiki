@@ -18,7 +18,7 @@
     * relatives can have any completion/execution states and progresses
     * progress must be from zero till the 99,(9) percent
   * freezed
-    * any started task, blocked in the current moment by user
+    * any task, blocked in the current moment by user
     * internal tasks can have any self completion/executionstates but must have pointed freezedBy status
     * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status
     * progress must be from zero till the 99,(9) percent
@@ -129,14 +129,20 @@
     * the freezedBy state can be applied for not finished
       * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
       * external relatives for freezedBy task (with strict internal execution state) and their (external relatives) external, parent, children tasks and recursively for all their relatives with strict internal execution state
-    * progress can by from zero to 99,(9)%
-    * changing the state or progress changing is impossible (except the case if freezedWithForciblyUnlockedBy's state of the blocked task)
+    * blocked progress can by from zero to 99,(9)%
+    * any changing for the considered task is impossible (except the cases when the self completion state of the blocked task is freezedWithUnlocked or freezedWithUnclockedBy)
 
-## Switching between the pointed task's states (basic rules)
+## Transitions of the pointed completion states
+  * (trigger_setPointedComplitionStateFreezedBy)
 * to freezedBy state can be added to any task
   * the freezedBy state can be applied for not finished
     * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
     * external relatives for freezedBy task (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)
-  * when task is freezedBy the progress is blocked
+  * when task is freezedBy any progress is blocked
   * optional - logging the changing state
+    * automatically changing the state of the relative tasks if one of the tasks is in "freezed" state or freezedWithUnlockedBy (except the unlockers)
+  * (postCondition9.1()) O? - verify that the user's tasks have no cycles (//TODO more effective) 
+  * (postCondition9.2()) O? - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
+  * (postCondition9.3()) M - logging the changing state
+
  

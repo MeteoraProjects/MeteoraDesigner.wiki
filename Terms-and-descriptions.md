@@ -1,6 +1,6 @@
 //TODO
 * analysis classes - precisely named classes with key attributes and behavior
-* blocked - (in context of task's description) are directly (freezed) or indirectly (freezedBy) blocked for any changes tasks, the using of the features described in completion states and execution states pages (TODO anchor)
+* blocked - (in context of task's states) are directly (freezed) or indirectly (freezedBy) blocked for any changes tasks, the using of the features described in completion states and execution states pages (TODO anchor)
 * children - (in context of task's relatives) are tasks that is performing after the considered (current) task, can be direct (nearest) or indirect (children of the direct children and so on)
 * clone - (in context of task's description) object with the same attributes like original objects, but with another id
 * completion states - (in context of task's states) are states of task's readiness //TODO anchor

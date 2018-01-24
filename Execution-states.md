@@ -34,7 +34,7 @@
       * parallel strict internal execution
         * the similar to the serial-strict
 
-  * mono internal execution states
+  * <a name = MonoInternalExecutionState>mono internal execution states</a>
     * concept - can be chosen to start any from the subtasks of the considered task and only one can be active at any moment from the considered task's context (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks))
     * mono internal execution states are
       * mono internal execution

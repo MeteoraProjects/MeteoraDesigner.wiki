@@ -13,15 +13,15 @@
 * internal - (in context of task's relatives, similar to subtasks) are tasks that is owned by the considered (current) task, direct (primary subtasks) or indirect (subtasks of the primary subtasks so on)
 * internal execution states - (in context of task's states, type of execution states) are possible states of execution //TODO anchor link
 * mono-like - (in context of task's states) is task semantically executing almost similar to mono execution states  //TODO anchor link
-* non-stricts - (in context of task's states) are tasks whith strict execution types, semantically more connected with copmletion states  //TODO anchor link
+* non-stricts - (in context of task's states) are tasks whith strict execution states, semantically lesser connected with copmletion states, than stricts  //TODO anchor link
 * parallel-like - (in context of task's states) is task semantically executing almost similar to parallel  //TODO anchor link
 * parents - (in context of task's relatives) are tasks that is performing before the considered (current) tasks, can be direct (nearest) or indirect (parents of the direct parents and so on)
-* pointed completion states
-* progress
-* relative
-* self completion states
-* serial-like
-* stricts
+* pointed completion states - (in context of task's states) are states of task's readiness with higher privileges, than self competion states //TODO anchor
+* progress - (in context of task's attribures) is tasks most basic attribure, showing the readiness of the task
+* relative - (in context of task's relatives) - are parent, children, external, internal tasks of the considered task
+* self completion states - (in context of task's states) are type of self completion states //TODO anchor
+* serial-like - (in context of task's states) is task semantically executing almost similar to serial  //TODO anchor link
+* stricts - (in context of task's states) are tasks whith strict execution states, semantically more connected with copmletion states  //TODO anchor link
 * subtask
 * triggering
 * unique

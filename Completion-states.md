@@ -1,4 +1,4 @@
-# Self completion states
+# <a name="SelfCompletionStates">Self completion states</a>
 ## Self completion states description
 * completion states core semantic
    * describing a task's self conditions in the context of the completion stage

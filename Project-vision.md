@@ -1,1 +1,1 @@
-Design the focused vision of your universe every day and maximize the potential with the Meteora Designer.
+Design the focused vision of your universe every day to maximize the potential with the Meteora Designer.

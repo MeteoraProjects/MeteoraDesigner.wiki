@@ -48,9 +48,10 @@
   * (trigger_setSelfComplitionStateDisabled)
     * triggering
       * when user creating the draft from existing task or from draft
+        * user can create new draft and add to subtasks already existing tasks or drafts
         * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
         * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones
-      * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled
+      * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even afrer creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
   * (postCondition1.1()) M - check that all fields set is unique
   * (postCondition1.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
   * (postCondition1.3()) M - verify that the user's tasks will have no cycles (//TODO more effective) 

@@ -31,7 +31,7 @@
   * freezedWithForciblyUnlockedRelativesBy
     * state for any task, blocked in the current moment by user but with option for the task's unlockers to use the relatives of the considered task, and restrictions for the strict internal execution modes doesn't apply for the unlockers
     * only non-stricts and stricts registered as unlocker/unlockers can change the state and progress of the freezedBy tasks
-    * internal tasks can have any self completion/execution states but must have pointed freezedBy status
+    * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status
     * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status
     * progress can by from zero to 99,(9)%
     * progress changing is blocked

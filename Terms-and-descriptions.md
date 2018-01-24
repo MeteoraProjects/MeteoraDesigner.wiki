@@ -12,15 +12,15 @@
 * external - (in context of task's relatives) are tasks that is owner of the considered (current) task, can be direct (primary owners) or indirect (owners of the primary owners and so on)
 * internal - (in context of task's relatives, similar to subtasks) are tasks that is owned by the considered (current) task, direct (primary subtasks) or indirect (subtasks of the primary subtasks so on)
 * [internal execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates) - (in context of task's states, type of execution states) are possible states of execution
-* mono-like - (in context of task's states) is task semantically executing almost similar to mono [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#MonoInternalExecutionState)
+* mono-like - (in context of task's states) is task semantically executing almost similar to [mono execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#MonoInternalExecutionState)
 * non-stricts - (in context of task's states) are tasks whith strict [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates), semantically lesser connected with copmletion states, than stricts
-* parallel-like - (in context of task's states) is task semantically executing almost similar to parallel [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates)
+* parallel-like - (in context of task's states) is task semantically executing almost similar to [parallel execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#ParallelInternalExecutionState)
 * parents - (in context of task's relatives) are tasks that is performing before the considered (current) tasks, can be direct (nearest) or indirect (parents of the direct parents and so on)
-* pointed [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are states of task's readiness with higher privileges, than self competion states //TODO anchor
+* pointed [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are states of task's readiness with higher privileges, than self competion states
 * progress - (in context of task's attribures) is tasks most basic attribure, showing the readiness of the task
 * relative - (in context of task's relatives) - are parent, children, external, internal tasks of the considered task
 * self [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are type of self completion states //TODO anchor
-* serial-like - (in context of task's states) is task semantically executing almost similar to serial  //TODO anchor link
+* serial-like - (in context of task's states) is task semantically executing almost similar to [serial execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#SerialInternalExecutionState)
 * stricts - (in context of task's states) are tasks whith strict [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates), semantically more connected with copmletion states
 * subtask - (in context of task's relatives) - similar to internal tasks
 * triggering - (in context of task's state transitions) - signalling to change a task's any state

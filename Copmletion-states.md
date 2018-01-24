@@ -19,16 +19,16 @@
     * progress must be from zero till the 99,(9) percent
   * freezed
     * any task, blocked in the current moment by user
-    * internal tasks can have any self completion/executionstates but must have pointed freezedBy status
+    * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status
     * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
-  * freezedWithForciblyUnlockedRelatives
-    * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedRelatives task gets freezedBy self completion state so restrictions for the strict internal execution modes doesn't apply
+  * freezedWithForciblyUnlockedUnlocked
+    * this state is for blocked tasks, describes that none of the relatives of the freezedWithForciblyUnlockedUnlocked task gets freezedBy self completion state so restrictions for the strict internal execution modes doesn't apply
     * relatives can have any completion/execution states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
-  * freezedWithForciblyUnlockedRelativesBy
+  * freezedWithForciblyUnlockedUnlockedBy
     * state for any task, blocked in the current moment by user but with option for the task's unlockers to use the relatives of the considered task, and restrictions for the strict internal execution modes doesn't apply for the unlockers
     * only non-stricts and stricts registered as unlocker/unlockers can change the state and progress of the freezedBy tasks
     * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status
@@ -68,8 +68,8 @@
   * (postCondition2.2()) M - verify that the user's tasks will have no cycles (//TODO more effective) 
   * (postCondition2.3()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition2.4()) M - logging the changing state
-* to active state is possible from enabled, freezed, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
-  * (preCondition3.1()) M - verify, that the task's state is one of the list - enabled, freezed, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed, tentative
+* to active state is possible from enabled, freezed, FreezedWithForciblyUnlockedUnlockedBy, FreezedWithForciblyUnlockedUnlocked, completed
+  * (preCondition3.1()) M - verify, that the task's state is one of the list - enabled, freezed, FreezedWithForciblyUnlockedUnlockedBy, FreezedWithForciblyUnlockedUnlocked, completed, tentative
   * (trigger_setSelfComplitionStateActive)
     * triggering
       * when user switch task to active in the handmode
@@ -78,8 +78,8 @@
   * (postCondition3.2()) M - verify that the user's tasks have will no cycles (//TODO more effective) 
   * (postCondition3.3()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition3.4()) M - logging the changing state
-* to freezed state is possible from enabled, active, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed
-  * (preCondition4.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedBy, FreezedWithForciblyUnlocked, completed, tentative
+* to freezed state is possible from enabled, active, FreezedWithForciblyUnlockedUnlockedBy, FreezedWithForciblyUnlockedUnlocked, completed
+  * (preCondition4.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedUnlockedBy, FreezedWithForciblyUnlockedUnlocked, completed, tentative
   * (trigger_setSelfComplitionStateFreezed)
     * triggering
       * when user switch task to freezed in the handmode
@@ -89,32 +89,32 @@
   * (postCondition4.3()) M - verify that the user's tasks will have no cycles (//TODO more effective) 
   * (postCondition4.4()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition4.5()) M - logging the changing state
-* to freezedWithForciblyUnlockedBy is possible from enabled, active, FreezedWithForciblyUnlocked, freezed, completed
-  * (preCondition5.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlocked, freezed, completed, tentative
-  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedBy)
+* to freezedWithForciblyUnlockedUnlockedBy is possible from enabled, active, FreezedWithForciblyUnlockedUnlocked, freezed, completed
+  * (preCondition5.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedUnlocked, freezed, completed, tentative
+  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedUnlockedBy)
     * triggering
-      * when user switch task to FreezedWithForciblyUnlockedBy in the handmode
-      * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedBy
+      * when user switch task to FreezedWithForciblyUnlockedUnlockedBy in the handmode
+      * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedUnlockedBy
   * (postCondition5.1()) M - verify task's relatives will get freezedBy status
-  * (postCondition5.2()) validate the future adding information about the unlocker to the freezedWithForciblyUnlockedBy's task, so during attempt to change state/any freezedBy condition the application authentificates the caller task and authorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
-  * (postCondition5.3()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedBy state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedBy
+  * (postCondition5.2()) validate the future adding information about the unlocker to the freezedWithForciblyUnlockedUnlockedBy's task, so during attempt to change state/any freezedBy condition the application authentificates the caller task and authorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
+  * (postCondition5.3()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedUnlockedBy state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedUnlockedBy
   * (postCondition5.4()) M - verify that the user's tasks have will no cycles (//TODO more effective) 
   * (postCondition5.5()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition5.6()) M - logging the changing state
-* to freezedWithforciblyUnlocked state is possible from enabled, active, FreezedWithForciblyUnlockedBy, freezed, completed
-  * (preCondition6.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedBy, freezed, completed, tentative
-  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlocked)
+* to freezedWithforciblyUnlocked state is possible from enabled, active, FreezedWithForciblyUnlockedUnlockedBy, freezed, completed
+  * (preCondition6.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedUnlockedBy, freezed, completed, tentative
+  * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedUnlocked)
     * triggering
-      * when user switch task to FreezedWithForciblyUnlocked in the handmode
-      * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlocked
+      * when user switch task to FreezedWithForciblyUnlockedUnlocked in the handmode
+      * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedUnlocked
       * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
   * (postCondition6.1()) M - verify task's relatives will get freezedBy status
-  * (postCondition6.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlocked state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlocked
+  * (postCondition6.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedUnlocked state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedUnlocked
   * (postCondition6.3()) M - verify that the user's tasks will have no cycles (//TODO more effective) 
   * (postCondition6.4()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition6.5()) M - logging the changing state
-* to completed state is possible from enabled, active, freezed, FreezedWithForciblyUnlocked, FreezedWithForciblyUnlockedBy states
-  * (preCondition7.1()) M - verify, that the task's state is one of the list - enabled, active, freezed, FreezedWithForciblyUnlocked, FreezedWithForciblyUnlockedBy, tentative
+* to completed state is possible from enabled, active, freezed, FreezedWithForciblyUnlockedUnlocked, FreezedWithForciblyUnlockedUnlockedBy states
+  * (preCondition7.1()) M - verify, that the task's state is one of the list - enabled, active, freezed, FreezedWithForciblyUnlockedUnlocked, FreezedWithForciblyUnlockedUnlockedBy, tentative
   * (trigger_setSelfComplitionStateComplited)
     * triggering
       * when user switch task to completed in the handmode
@@ -159,5 +159,3 @@
   * (postCondition9.4()) O? - verify that the user's tasks have no cycles (//TODO more effective) 
   * (postCondition9.5()) O? - verify the renewal pointed completion states for the user's tasks (//TODO more effective)
   * (postCondition9.6()) M - logging the changing state
-
- 

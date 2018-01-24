@@ -12,7 +12,7 @@
     * concept - serial internal states are for task's that internal tasks must execute only in sequence and one and only subtask is permitted to execution for the considered task at any moment (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks)
     * serial internal execution states are
       * serial internal execution    
-        * if the next subtask permitted for execution in sequence is freezed/freezedWithUnlock/freezedWithUnlockBy, the application shifts the permitted task's position to the next enabled or active subtask
+        * if the next subtask to execute in sequence is freezed/freezedWithUnlock/freezedWithUnlockBy, the application shifts the permitted task's position to the next enabled or active subtask
       * serial strict
         * in case if any relative of considered is freezed (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task is getting pointed freezedBy state, and all it's progress id blocked
         * in case if any relative of considered task is freezedWithUnlocked (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict

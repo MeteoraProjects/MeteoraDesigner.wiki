@@ -12,22 +12,22 @@
     * concept - serial internal states are for task's that internal tasks must execute only in sequence and one and only subtask is permitted to execution for the considered task at any moment (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks)
     * serial internal execution states are
       * serial internal execution    
-        * if the next subtask to execute in sequence is freezed/freezedWithUnlock/freezedWithUnlockBy, the application shifts the permitted task's position to the next enabled or active subtask
+        * if the next subtask to execute in sequence is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy, the application shifts the permitted task's position to the next enabled or active subtask
       * serial strict
         * in case if any relative of considered is freezed (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task is getting pointed freezedBy state, and all it's progress id blocked
-        * in case if any relative of considered task is freezedWithUnlocked (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict
-        * in case if any relative/relatives of considered task is/are in freezedWithUnlockedBy state/states (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedBy task/tasks (!)
+        * in case if any relative of considered task is freezedWithUnlockedRelatives (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict
+        * in case if any relative/relatives of considered task is/are in freezedWithUnlockedRelativesBy state/states (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedRelativesBy task/tasks (!)
 
   * concurrent execution states
     * concept - states for tasks permits any kind of execution (user may implement serial-like, concurrent-like, parallel-like, mono-like execution order for the considered task's internal tasks by himself, because it's up to user), but semantic of the name of the execution state presumes the concurrent implementation
     * concurrent internal execution states are
       * concurrent internal execution
-        * if any of the subtasks is freezed/freezedWithUnlock/freezedWithUnlockBy/freezedBy, the considered task's overall execution won't be affected and the active subtasks continue their executions
+        * if any of the subtasks is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy/freezedBy, the considered task's overall execution won't be affected and the active subtasks continue their executions
       * concurrent strict internal execution
         * similar to the serial-strict internal execution
 
   * parallel internal execution states
-    * concept - after starting of any subtask of the considered task all subtasks become active (except the case of activating subtask that was freezed/frozenWithUnlocked/frozenWithUnlockedBy/frozenBy before, in this particular case starting on one task doesn't activating other blocked)
+    * concept - after starting of any subtask of the considered task all subtasks become active (except the case of activating subtask that was freezed/frozenWithUnlockedRelatives/frozenWithUnlockedRelativesBy/frozenBy before, in this particular case starting on one task doesn't activating other blocked)
     * parallel internal execution states are
       * parallel internal execution
         * similar to the concurrent internal execution

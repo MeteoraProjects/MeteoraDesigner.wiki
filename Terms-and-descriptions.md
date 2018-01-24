@@ -22,6 +22,6 @@
 * self completion states - (in context of task's states) are type of self completion states //TODO anchor
 * serial-like - (in context of task's states) is task semantically executing almost similar to serial  //TODO anchor link
 * stricts - (in context of task's states) are tasks whith strict execution states, semantically more connected with copmletion states  //TODO anchor link
-* subtask
-* triggering
-* unique
+* subtask - (in context of task's relatives) - similar to internal tasks
+* triggering - (in context of task's state transitions) - signalling to change a task's any state
+* unique - (in context of task's attributes) - task with unique attributes

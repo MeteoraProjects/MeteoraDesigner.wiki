@@ -14,9 +14,9 @@
       * serial internal execution    
         * if the next subtask to execute in sequence is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy, the application shifts the permitted task's position to the next enabled or active subtask
       * serial strict
-        * in case if any relative of considered is freezed (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task is getting pointed freezedBy state, and all it's progress id blocked
-        * in case if any relative of considered task is freezedWithUnlockedRelatives (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict
-        * in case if any relative/relatives of considered task is/are in freezedWithUnlockedRelativesBy state/states (the application automatically setting to the relatives tasks  freezedBy pointed completion state (if it's not in the self completed state)) the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedRelativesBy task/tasks (!)
+        * in case if any relative of considered is freezed the considered task is getting pointed freezedBy state, and all it's progress is blocked
+        * in case if any relative of considered task is freezedWithUnlockedRelatives the considered task acting like corresponding non-strict
+        * in case if any relative/relatives of considered task is/are in freezedWithUnlockedRelativesBy state/states the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedRelativesBy task/tasks (!)
 
   * <a name = ConcurrentInternalExecutionState>concurrent internal execution states</a>
     * concept - states for tasks permits any kind of execution (user may implement serial-like, concurrent-like, parallel-like, mono-like execution order for the considered task's internal tasks by himself, because it's up to user), but semantic of the name of the execution state presumes the concurrent implementation

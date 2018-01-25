@@ -33,6 +33,7 @@
     * only non-stricts and some stricts (stricts that are registered as unlocker/unlockers) can change the state and progress of the freezedBy tasks
     * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status (and recursively for all their internal relatives with any internal execution state)
     * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
+    * any frozenBy task can unlock itself by registering as unlocker for blocked task
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
   * completed
@@ -148,7 +149,7 @@
       * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
       * external relatives for freezedBy task (with strict internal execution state) and their (external relatives) external, parent, children tasks (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
     * blocked progress can by from zero to 99,(9)%
-    * any changing for the considered task is impossible (except the cases when the self completion state of the blocked task is freezedWithUnlockedRelatives or freezedWithUnclockedBy)
+    * any changing for the considered task is impossible for stricts (except the cases when the self completion state of the blocked (other) task is freezedWithUnlockedRelatives or freezedWithUnclockedBy (unlockers can unlock changing the freezedBy task)
 
 ## <a name="pointedCompletionStatesTransitions">Transitions of the pointed completion states</a>
   * (trigger_setPointedComplitionStateFreezedBy)

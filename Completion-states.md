@@ -29,7 +29,7 @@
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelativesBy
-    * state for any task, blocked in the current moment by user but with option for the task's unlockers to use the relatives of the considered task, and restrictions for the strict internal execution modes doesn't apply for the unlockers
+    * state for any task, blocked in the current moment by user but with option for the task's unlockers to use the frozenBy relatives of the considered task, and restrictions for the strict internal execution modes doesn't apply for the unlockers
     * only non-stricts and stricts registered as unlocker/unlockers can change the state and progress of the freezedBy tasks
     * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status
     * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status
@@ -85,7 +85,7 @@
     * triggering
       * when user switch task to freezed in the handmode
       * user have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to freezed
-  * (postCondition4.1()) M - verify task's relatives will get freezedBy status
+  * (postCondition4.1()) M - verify task's mentioned in state description relatives will get freezedBy status
   * (postCondition4.2()) M - verify task's with internal relatives, in case of the choozen option "freeze all internal tasks" recursively subtask's internal relatives) safe completion state will be freezed
   * (postCondition4.3()) M - verify that the user's tasks will have no cycles (//TODO more effective) 
   * (postCondition4.4()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
@@ -96,7 +96,7 @@
     * triggering
       * when user switch task to FreezedWithForciblyUnlockedRelativesBy in the handmode
       * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedRelativesBy
-  * (postCondition5.1()) M - verify task's relatives will get freezedBy status
+  * (postCondition5.1()) M - verify task's mentioned in state description relatives will get freezedBy status
   * (postCondition5.2()) validate the future adding information about the unlocker to the freezedWithForciblyUnlockedRelativesBy's task, so during attempt to change state/any freezedBy condition the application authentificates the caller task and authorize it (give the right to change the freezedBy task or prohibiting the changing ig id of the caller is not the same, as the unlocker's id)
   * (postCondition5.3()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelativesBy state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedRelativesBy
   * (postCondition5.4()) M - verify that the user's tasks have will no cycles (//TODO more effective) 
@@ -109,7 +109,7 @@
       * when user switch task to FreezedWithForciblyUnlockedRelatives in the handmode
       * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedRelatives
       * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
-  * (postCondition6.1()) M - verify task's relatives will get freezedBy status
+  * (postCondition6.1()) M - verify that there won't be any freezedBy point states caused by some previous state
   * (postCondition6.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelatives state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedRelatives
   * (postCondition6.3()) M - verify that the user's tasks will have no cycles (//TODO more effective) 
   * (postCondition6.4()) M - verify the future renewal pointed completion states for the user's tasks (//TODO more effective)
@@ -153,7 +153,7 @@
 ## <a name="pointedCompletionStatesTransitions">Transitions of the pointed completion states</a>
   * (trigger_setPointedComplitionStateFreezedBy)
     * triggering
-      * automatically when for the relative tasks if one of the tasks is in "freezed" state
+      * automatically for the mentioned in descriptions relatives of some task that is in frozen or freezedWithUnlockedRelativesBy state
   * (postCondition9.1()) M check than task is not finished
   * (postCondition9.2()) check that freezedBy will be for internal relatives of frozen task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
   * (postCondition9.3()) check that freezedBy will be for external relatives of frozen (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)

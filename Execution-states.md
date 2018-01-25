@@ -13,6 +13,7 @@
     * serial internal execution states are
       * serial internal execution    
         * if the next subtask to execute in sequence is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy, the application shifts the permitted task's position to the next enabled or active subtask
+        * if any of external (or/and recursively external's external task) is in frozen or frozenWithForciblyUnlockedBy state (and the task is not unlocker for the mentioned blocked task/tasks) then they become frozenBy
       * serial strict
         * in case if any relative of considered is freezed the considered task is getting pointed freezedBy state, and all it's progress is blocked
         * in case if any relative of considered task is freezedWithUnlockedRelatives the considered task acting like corresponding non-strict
@@ -23,6 +24,7 @@
     * concurrent internal execution states are
       * concurrent internal execution
         * if any of the subtasks is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy/freezedBy, the considered task's overall execution won't be affected and the active subtasks continue their executions
+        * if any of external (or/and recursively external's external task) is in frozen or frozenWithForciblyUnlockedBy state (and the task is not unlocker for the mentioned blocked task/tasks) then they become frozenBy
       * concurrent strict internal execution
         * similar to the serial-strict internal execution
 

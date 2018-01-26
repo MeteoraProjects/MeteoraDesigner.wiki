@@ -1,13 +1,13 @@
 # <a name =InternalExecutionStates>Internal execution states</a>
-## Internal execution states description
-### Internal execution states core semantic
+## M - Internal execution states description
+### M - Internal execution states core semantic
   * internal execution states describes types of execution of any considered task in the context of order of execution of the task's internal subtasks (only adjacent internal relatives) and the way how the internal subtask's completion states can influence all other tasks (that have any relations with the considered task)
   * any task must have only one internal execution state at any moment
   * considered task with any of the internal execution states doesn't have to be unique
   * any execution state can be used simultaneously with any completion state
   * any internal task of the considered task must have one of the corresponding external tasks
 
-### Internal execution states full description
+### M - Internal execution states full description
   * <a name = SerialInternalExecutionState>serial internal execution states</a>
     * concept - serial internal states are for task's that internal tasks must execute only in sequence and one and only subtask is permitted to execution for the considered task at any moment (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks)
     * serial internal execution states are
@@ -44,7 +44,16 @@
       * mono strict internal execution
         * the similar to the serial-strict internal execution
 
-## Internal execution states transitions
-# External execution states
-## External execution states description
-## External execution states transitions
+## M - Transition of internal execution states (common principle)
+* to any considered state is possible to switch from any internal execution state
+  * (trigger_switchToInternalExecutionStateName - name of the state, any of eigth)
+    * triggering
+      * user changing the state by his will in a handmode
+  * (postCondition1.1.1()) verify task with internal relatives, in case of the choozen option "switch all internal 
+subtasks recursively" will be swithed to considered internal execution state
+      * (postCondition1.1.2()) verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
+      * (postCondition1.1.3()) ask the user updateCheckNoCycle or not
+
+# O - External execution states
+## O - External execution states description
+## O - External execution states transitions

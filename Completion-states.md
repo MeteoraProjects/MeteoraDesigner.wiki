@@ -65,14 +65,14 @@
     * (postCondition1.2.1()) M - check that fields set is unique
     * (postCondition1.2.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
     * (postCondition1.2.3()) M - logging the changing state
-    * (postCondition1.2.4()) M - ask the user updateNoCycle or not
+    * (postCondition1.2.4()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to enabled state is possible from
   * enabled state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing enabled task
     * (postCondition2.1.1()) M - verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
-    * (postCondition2.1.2()) M - updateCheckNoCycleValidateFrozenByRenewal
+    * (postCondition2.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * any other state
     * (trigger_setSelfComplitionStateEnabled)
       * triggering
@@ -84,14 +84,14 @@
     * (postCondition2.2.1()) M - verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
     * (postCondition2.2.2()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
     * (postCondition2.2.3()) M - logging the changing state
-    * (postCondition2.2.4()) M - ask the user if UpdateNoCycles or not
+    * (postCondition2.2.4()) M - ask the user if [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to active state is possible from
   * active state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing active task
     * (postCondition3.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be active
-    * (postCondition3.1.2()) M - updateCheckNoCycleValidateFrozenByRenewal
+    * (postCondition3.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
     * (preCondition3.1.1()) M - verify, that the task's state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateActive)
@@ -101,14 +101,14 @@
     * (postCondition3.2.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be active
     * (postCondition3.2.2()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
     * (postCondition3.2.3()) M - logging the changing state
-    * (postCondition3.2.4()) M - ask the user UpdateNoCycles or not
+    * (postCondition3.2.4()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to frozen state is possible from
   * frozen state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing frozen task
     * (postCondition4.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozen
-    * (postCondition4.1.2()) M - updateCheckNoCycleValidateFrozenByRenewal
+    * (postCondition4.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
     * (preCondition4.2.1()) M - verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateFrozen)
@@ -119,14 +119,14 @@
     * (postCondition4.2.2()) M - verify task's with internal relatives, in case of the choozen option "freeze all internal tasks" recursively subtask's internal relatives) safe completion state will be frozen
     * (postCondition4.2.3()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
     * (postCondition4.2.4()) M - logging the changing state
-    * (postCondition4.2.5()) M - ask the user UpdateNoCycles or not
+    * (postCondition4.2.5()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to frozenWithForciblyUnlockedRelativesBy is possible from
   * frozenWithForciblyUnlockedRelativesBy state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelativesBy task
     * (postCondition5.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozenWithForciblyUnlockedRelativesBy
-    * (postCondition5.1.2()) M - updateCheckNoCycleValidateFrozenByRenewal
+    * (postCondition5.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed
     * (preCondition5.2()) M - verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelativesBy)
@@ -138,14 +138,14 @@
     * (postCondition5.2.3()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelativesBy state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FrozenWithForciblyUnlockedRelativesBy
     * (postCondition5.2.4()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
     * (postCondition5.2.5()) M - logging the changing state
-    * (postCondition5.2.6()) M - ask the user UpdateNoCycles or not
+    * (postCondition5.2.6()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to frozenWithforciblyUnlockedRelatives state is possible from
   * frozenWithForciblyUnlockedRelatives state
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelatives task
     * (postCondition6.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozenWithForciblyUnlockedRelatives
-    * (postCondition6.1.2()) M - updateCheckNoCycleValidateFrozenRenewal
+    * (postCondition6.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
  enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed
     * (preCondition6.1()) M - verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelatives)
@@ -157,14 +157,14 @@
     * (postCondition6.2.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelatives state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FrozenWithForciblyUnlockedRelatives
     * (postCondition6.2.3()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective) 
     * (postCondition6.2.4()) M - logging the changing state
-    * (postCondition6.2.5()) M - ask the user UpdateNoCycles or not
+    * (postCondition6.2.5()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to completed state is possible from
   * completed state
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing completed task
     * (postCondition7.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be completed
-    * (postCondition7.1.2()) M - updateCheckNoCycleValidateFrozenRenewal
+    * (postCondition7.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, active, frozen, FrozenWithForciblyUnlockedRelatives, FrozenWithForciblyUnlockedRelativesBy states
     * (preCondition7.2.1()) M - verify, that the task's state is one of the list - enabled, active, frozen, FrozenWithForciblyUnlockedRelatives, FrozenWithForciblyUnlockedRelativesBy, tentative
     * (trigger_setSelfComplitionStateComplited)
@@ -174,13 +174,13 @@
     * (postCondition7.2.1()) M - verify task's with internal relatives, in case of the choozen option "complete all internal tasks" recursively subtask's internal relatives) safe completion state will be completed
     * (postCondition7.2.2()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
     * (postCondition7.2.3()) M - logging the changing state
-    * (postCondition7.2.4()) M - ask the user UpdateNoCycles or not
+    * (postCondition7.2.4()) M - ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
 * to tentative state is possible from
   * tentative state
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing tentative task
-    * (postCondition8.1.1()) M - updateCheckNoCycleValidateFrozenRenewal
+    * (postCondition8.1.1()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * completed state
     * (preCondition8.2.1()) M - verify, that the task's state is completed
     * (trigger_setSelfComplitionStateTentative)

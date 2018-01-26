@@ -146,7 +146,7 @@
         * user updating the changes in existing frozenWithForciblyUnlockedRelatives task
     * (postCondition6.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozenWithForciblyUnlockedRelatives
     * (postCondition6.1.2()) M - [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
- enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed
+  * enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed
     * (preCondition6.1()) M - verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelatives)
       * triggering

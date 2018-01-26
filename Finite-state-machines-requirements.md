@@ -1,1 +1,1 @@
-[[https://github.com/MeteoraProjects/MeteoraDesigner/blob/dev/Untitled%20Diagram.png|alt=StateMachine SelfCompletionState]]
+[[https://github.com/MeteoraProjects/MeteoraDesigner/blob/dev/FSM_self_compl_state.png|alt=StateMachine SelfCompletionState]]

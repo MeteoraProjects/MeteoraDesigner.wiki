@@ -24,7 +24,7 @@
 * M - task must have one and only self completion state at any moment
 * M - task can have [pointed completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#pointedCompletionStates) and the [pointed transitions](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#pointedCompletionStatesTransitions)
   * frozenBy
-* M - task can have eight [internal execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates)
+* M - task can have eight [internal execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates) with corresponding [transition rules](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#transitionsInternalExecutionStates)
   * serial
   * serial strict
   * concurrent

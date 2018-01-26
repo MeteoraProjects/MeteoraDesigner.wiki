@@ -1,4 +1,4 @@
-## Options of task update
+## Abstract options of task update
 ### Abstract task update algorithm
 
 * Check if id is legal
@@ -7,6 +7,11 @@
   * Validate the updating fields on the corresponding application tier
 * Update the task with considering all the fields, including states and other relations
 
-### Abstract task updateNoCycle algorithm
+### Abstract task updateCheckNoCycle algorithm
 The same abstract, but with the step in validation stage
-  * validate if not cycle exists
+  * check there are no cycle exist
+
+### Abstract task updateCheckNoCycleVerifyFreezedByRenewal algorithm
+The same abstract, but with additional steps in validation stage
+  * check there are no cycle exist
+  * validate the freezedBy pointed completion state renewal

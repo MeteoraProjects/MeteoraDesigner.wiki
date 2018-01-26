@@ -6,7 +6,7 @@
 * authentification and autorization
 * administrator and user roles
 
-### User requirements
+### M - User requirements
 * M - ability to create/read/update/delete tasks
 * M - task must have description and planned start/end timestamps
 * M - if the completion planned timestamp is happened before for not completed task, than the current time, user must recieve the notice 

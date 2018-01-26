@@ -53,7 +53,7 @@
         * user updating the changes in existing draft 
     * (postCondition1.1.1()) M - check that fields set is unique
     * (postCondition1.1.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
-    * (postCondition1.1.4()) M - [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) (drafts and their internal  tasks can't be frozenBy)
+    * (postCondition1.1.3()) M - [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) (drafts and their internal  tasks can't be frozenBy)
   * any other state
     * (trigger_setSelfComplitionStateDisabled)
       * triggering

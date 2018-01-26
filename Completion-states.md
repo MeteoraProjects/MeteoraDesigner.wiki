@@ -140,6 +140,12 @@
     * (postCondition5.2.5()) M - logging the changing state
     * (postCondition5.2.6()) M - ask the user UpdateNoCycles or not
 * to freezedWithforciblyUnlockedRelatives state is possible from
+  * freezedWithForciblyUnlockedRelatives state
+    * (trigger_updateCheckNoCycleValidateFreezedRenewal)
+      * triggering
+        * user updating the changes in existing freezedWithForciblyUnlockedRelatives task
+    * (postCondition6.1.1()) M - verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be freezedWithForciblyUnlockedRelatives
+    * (postCondition6.1.2()) M - updateCheckNoCycleValidateFreezedRenewal
  enabled, active, FreezedWithForciblyUnlockedRelativesBy, freezed, completed
     * (preCondition6.1()) M - verify, that the task's state is one of the list - enabled, active, FreezedWithForciblyUnlockedRelativesBy, freezed, completed, tentative
     * (trigger_setSelfComplitionStateFreezedWithForciblyUnlockedRelatives)
@@ -147,11 +153,11 @@
         * when user switch task to FreezedWithForciblyUnlockedRelatives in the handmode
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFreezedWithForciblyUnlockedRelatives
         * deleting information, if exists, about the existing freezedBy task, caused by the freezed task, so the freezing of the task doesn't affect all the relative tasks
-    * (postCondition6.1()) M - verify that there won't be any freezedBy point states caused by some previous state
-    * (postCondition6.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelatives state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedRelatives
-    * (postCondition6.3()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective) 
-    * (postCondition6.4()) M - logging the changing state
-    * (postCondition6.5()) M - ask the user UpdateNoCycles or not
+    * (postCondition6.2.1()) M - verify that there won't be any freezedBy point states caused by some previous state
+    * (postCondition6.2.2()) M - verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelatives state for all internal tasks" recursively subtask's internal relatives) safe completion state will be FreezedWithForciblyUnlockedRelatives
+    * (postCondition6.2.3()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective) 
+    * (postCondition6.2.4()) M - logging the changing state
+    * (postCondition6.2.5()) M - ask the user UpdateNoCycles or not
 * to completed state is possible from
   * enabled, active, freezed, FreezedWithForciblyUnlockedRelatives, FreezedWithForciblyUnlockedRelativesBy states
     * (preCondition7.1()) M - verify, that the task's state is one of the list - enabled, active, freezed, FreezedWithForciblyUnlockedRelatives, FreezedWithForciblyUnlockedRelativesBy, tentative

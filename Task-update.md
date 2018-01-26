@@ -9,4 +9,4 @@
 
 ### Abstract task updateNoCycle algorithm
 The same abstract, but with the step in validation stage
-  * - validate if not cycle exists
+  * validate if not cycle exists

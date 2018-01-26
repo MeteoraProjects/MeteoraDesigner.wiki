@@ -12,24 +12,24 @@
     * concept - serial internal states are for task's that internal tasks must execute only in sequence and one and only subtask is permitted to execution for the considered task at any moment (but can be the cases, when simultaneously several subtasks of the considered tasks is executing in the contexts of other external tasks, that is co-owners of that subtasks)
     * serial internal execution states are
       * serial internal execution    
-        * if the next subtask to execute in sequence is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy, the application shifts the permitted task's position to the next enabled or active subtask
+        * if the next subtask to execute in sequence is frozen/frozenWithUnlockedRelatives/frozenWithUnlockedRelativesBy, the application shifts the permitted task's position to the next enabled or active subtask
         * if any of external (or/and recursively external's external task) is in frozen or frozenWithForciblyUnlockedBy state (and the task is not unlocker for the mentioned blocked task/tasks) then they become frozenBy
       * serial strict
-        * in case if any relative of considered is freezed the considered task is getting pointed freezedBy state, and all it's progress is blocked
-        * in case if any relative of considered task is freezedWithUnlockedRelatives the considered task acting like corresponding non-strict
-        * in case if any relative/relatives of considered task is/are in freezedWithUnlockedRelativesBy state/states the considered task acting like corresponding non-strict only in the case, if it is unlocker for the freezedWithUnlockedRelativesBy task/tasks (!)
+        * in case if any relative of considered is frozen the considered task is getting pointed frozenBy state, and all it's progress is blocked
+        * in case if any relative of considered task is frozenWithUnlockedRelatives the considered task acting like corresponding non-strict
+        * in case if any relative/relatives of considered task is/are in frozenWithUnlockedRelativesBy state/states the considered task acting like corresponding non-strict only in the case, if it is unlocker for the frozenWithUnlockedRelativesBy task/tasks (!)
 
   * <a name = ConcurrentInternalExecutionState>concurrent internal execution states</a>
     * concept - states for tasks permits any kind of execution (user may implement serial-like, concurrent-like, parallel-like, mono-like execution order for the considered task's internal tasks by himself, because it's up to user), but semantic of the name of the execution state presumes the concurrent implementation
     * concurrent internal execution states are
       * concurrent internal execution
-        * if any of the subtasks is freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy/freezedBy, the considered task's overall execution won't be affected and the active subtasks continue their executions
+        * if any of the subtasks is frozen/frozenWithUnlockedRelatives/frozenWithUnlockedRelativesBy/frozenBy, the considered task's overall execution won't be affected and the active subtasks continue their executions
         * if any of external (or/and recursively external's external task) is in frozen or frozenWithForciblyUnlockedBy state (and the task is not unlocker for the mentioned blocked task/tasks) then they become frozenBy
       * concurrent strict internal execution
         * similar to the serial-strict internal execution
 
   * <a name = ParallelInternalExecutionState>parallel internal execution states</a>
-    * concept - after starting of any subtask of the considered task all subtasks become active (except the case of activating subtask that was freezed/frozenWithUnlockedRelatives/frozenWithUnlockedRelativesBy/frozenBy before, in this particular case starting on one task doesn't activating other blocked)
+    * concept - after starting of any subtask of the considered task all subtasks become active (except the case of activating subtask that was frozen/frozenWithUnlockedRelatives/frozenWithUnlockedRelativesBy/frozenBy before, in this particular case starting on one task doesn't activating other blocked)
     * parallel internal execution states are
       * parallel internal execution
         * similar to the concurrent internal execution

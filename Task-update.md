@@ -11,7 +11,7 @@
 The same as updateBasic, but with the step in validation stage
   * check there are no cycle exist
 
-### Abstract task updateCheckNoCycleVerifyFreezedByRenewal algorithm
+### Abstract task updateCheckNoCycleVerifyFrozenByRenewal algorithm
 The same as updateBacic, but with additional steps in validation stage
   * check there are no cycle exist
-  * validate the freezedBy pointed completion state renewal
+  * validate the frozenBy pointed completion state renewal

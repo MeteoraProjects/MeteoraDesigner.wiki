@@ -1,4 +1,7 @@
-//TODO
+* D (desirable) - functionality that should be built into the ready system
+* E (enhancement) - funtionality that may be used in the ready system
+* M (mandatory) - functionality that must be built into the ready system
+* O (optional) - funtionality that can be built into a ready system
 * analysis classes - precisely named classes with key attributes and behavior
 * blocked - (in context of task's states) are directly (frozen/frozenWithUnlockedRelatives/frozendWithUnlockedRelativesBy) or indirectly (frozenBy) blocked for any changes tasks, the using of the features described in [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) and execution states pages
 * children - (in context of task's relatives) are tasks that is performing after the considered (current) task, can be direct (nearest) or indirect (children of the direct children and so on)
@@ -16,10 +19,10 @@
 * non-stricts - (in context of task's states) are tasks whith strict [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates), semantically lesser connected with copmletion states, than stricts
 * parallel-like - (in context of task's states) is task semantically executing almost similar to [parallel execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#ParallelInternalExecutionState)
 * parents - (in context of task's relatives) are tasks that is performing before the considered (current) tasks, can be direct (nearest) or indirect (parents of the direct parents and so on)
-* pointed [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are states of task's readiness with higher privileges, than self competion states
+* [pointed [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are states of task's readiness with higher privileges, than self competion states
 * progress - (in context of task's attribures) is tasks most basic attribure, showing the readiness of the task
 * relative - (in context of task's relatives) - are parent, children, external, internal tasks of the considered task
-* self [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are type of self completion states //TODO anchor
+* [self [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are type of self completion states //TODO anchor
 * serial-like - (in context of task's states) is task semantically executing almost similar to [serial execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#SerialInternalExecutionState)
 * stricts - (in context of task's states) are tasks whith strict [execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates), semantically more connected with copmletion states
 * subtask - (in context of task's relatives) - similar to internal tasks

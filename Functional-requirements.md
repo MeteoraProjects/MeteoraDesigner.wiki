@@ -12,7 +12,7 @@
 * if the completion timestamp is less, than the current time, user must recieve the notice 
 * task can have multiple internal subtasks and multiple external tasks
 * task can have multiple parent tasks and multiple children tasks
-* task can have eight [self completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states)
+* task can have eight [self completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion_states)
   * disabled
   * enabled
   * active
@@ -21,8 +21,8 @@
   * frozenWithForsiblyUnlockedByRelatives
   * completed
   * tentative
-* task must have one and only self completion state at any moment, [self completions states transitions described here](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#transitionsSelfCompletionStates).
-* task can have [pointed completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#pointedCompletionStates) and the [pointed transitions](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Copmletion-states#pointedCompletionStatesTransitions)
+* task must have one and only self completion state at any moment, [self completions states transitions described here](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion_states#transitionsSelfCompletionStates).
+* task can have [pointed completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion_states#pointedCompletionStates) and the [pointed transitions](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion_states#pointedCompletionStatesTransitions)
   * frozenBy
 * task can have eight [internal execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates)
   * serial
@@ -83,4 +83,3 @@
   * search by one ore several contexts
   * search by one or several self or/and special metrics
   
-

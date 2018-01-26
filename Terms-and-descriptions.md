@@ -1,6 +1,6 @@
 //TODO
 * analysis classes - precisely named classes with key attributes and behavior
-* blocked - (in context of task's states) are directly (freezed/freezedWithUnlockedRelatives/freezedWithUnlockedRelativesBy) or indirectly (freezedBy) blocked for any changes tasks, the using of the features described in [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) and execution states pages
+* blocked - (in context of task's states) are directly (frozen/frozenWithUnlockedRelatives/frozendWithUnlockedRelativesBy) or indirectly (frozenBy) blocked for any changes tasks, the using of the features described in [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) and execution states pages
 * children - (in context of task's relatives) are tasks that is performing after the considered (current) task, can be direct (nearest) or indirect (children of the direct children and so on)
 * clone - (in context of task's description) object with the same attributes like original objects, but with another id
 * [completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates) - (in context of task's states) are states of task's readiness //TODO anchor

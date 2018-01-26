@@ -8,6 +8,7 @@
     * state for tasks that are drafts
     * always unique (fields set is unique)
     * progress must be equal to zero
+    * drafts and their internal tasks can't be freezedBy
   * enabled
     * initial state for all new tasks
     * any task, prepared for execution
@@ -19,8 +20,8 @@
     * progress must be from zero till the 99,(9) percent
   * freezed
     * any task, blocked in the current moment by user
-    * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status (and recursively for all their internal relatives with any internal execution state)
-    * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
+    * internal tasks (except completed and disabled) can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status (and recursively for all their internal relatives with any internal execution state)
+    * external, parent and children tasks that are strict (except completed and disabled) can have any self completion/execution states but must have pointed freezedBy status (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
   * freezedWithForciblyUnlockedRelatives
@@ -31,8 +32,8 @@
   * freezedWithForciblyUnlockedRelativesBy
     * state for any task, blocked in the current moment by user but with option for the task's unlockers to use the frozenBy relatives of the considered task, and restrictions for the strict internal execution modes doesn't apply for the unlockers
     * only non-stricts and some stricts (stricts that are registered as unlocker/unlockers) can change the state and progress of the freezedBy tasks
-    * internal tasks can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status (and recursively for all their internal relatives with any internal execution state)
-    * external, parent and children tasks that are strict can have any self completion/execution states but must have pointed freezedBy status (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
+    * internal tasks (except completed and disabled) can have any self completion/execution states (thus they can be as strict and non-strict) but must have pointed freezedBy status (and recursively for all their internal relatives with any internal execution state)
+    * external, parent and children tasks that are strict (except completed and disabled) can have any self completion/execution states but must have pointed freezedBy status (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
     * any frozenBy task can unlock itself by registering as unlocker for blocked task
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
@@ -46,6 +47,13 @@
 
 ## <a name="transitionsSelfCompletionStates">Transitions of self completion states</a>
 * to disabled state is possible from
+  * disabled state
+    * (trigger_updateCheckNoCycle)
+      * triggering
+        * user updating the changes in existing draft 
+    * (postCondition1.1.1()) M - check that fields set is unique
+    * (postCondition1.1.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
+    * (postCondition1.1.4()) M - updateCheckNoCycle (drafts and their internal  tasks can't be freezedBy)
   * any other state
     * (trigger_setSelfComplitionStateDisabled)
       * triggering
@@ -54,11 +62,17 @@
           * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones (disabled tasks, that are clones)
         * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even after creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
-    * (postCondition1.1()) M - check that fields set is unique
-    * (postCondition1.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
-    * (postCondition1.3()) M - logging the changing state
-    * (postCondition1.4()) M - ask the user updateNoCycle or not
+    * (postCondition1.2.1()) M - check that fields set is unique
+    * (postCondition1.2.2()) M - verify task's with internal relatives, in case of the choozen option "disable all internal tasks" recursively subtask's internal relatives) safe completion will be disabled
+    * (postCondition1.2.3()) M - logging the changing state
+    * (postCondition1.2.4()) M - ask the user updateNoCycle or not
 * to enabled state is possible from
+  * enabled state
+    * (trigger_updateCheckNoCycleValidateFreezedByRenewal)
+      * triggering
+        * user updating the changes in existing enabled task
+    * (postCondition2.1.1()) M - verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
+    * (postCondition2.1.2()) M - updateCheckNoCycleValidateFreezedByRenewal
   * any other state
     * (trigger_setSelfComplitionStateEnabled)
       * triggering
@@ -67,10 +81,10 @@
           * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones
         * when a user use the the option to forcibly switch the existing/draft task's internal subtask's  (and recursively subtask's internal relatives) states to enabled
-    * (postCondition2.1()) M - verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
-    * (postCondition2.2()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
-    * (postCondition2.3()) M - logging the changing state
-    * (postCondition2.4()) M - ask the user if UpdateNoCycles or not
+    * (postCondition2.2.1()) M - verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
+    * (postCondition2.2.2()) M - verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
+    * (postCondition2.2.3()) M - logging the changing state
+    * (postCondition2.2.4()) M - ask the user if UpdateNoCycles or not
 * to active state is possible from 
   * enabled, freezed, FreezedWithForciblyUnlockedRelativesBy, FreezedWithForciblyUnlockedRelatives, completed
     * (preCondition3.1()) M - verify, that the task's state is one of the list - enabled, freezed, FreezedWithForciblyUnlockedRelativesBy, FreezedWithForciblyUnlockedRelatives, completed, tentative
@@ -151,7 +165,7 @@
          * freezedBy
 * pointed completion states are
   * freezedBy
-    * the freezedBy state can be applied for not finished
+    * the freezedBy state can be applied for not disabled and not completed
       * internal relatives of freezed task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
       * external relatives for freezedBy task (with strict internal execution state) and their (external relatives) external, parent, children tasks (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
     * blocked progress can by from zero to 99,(9)%

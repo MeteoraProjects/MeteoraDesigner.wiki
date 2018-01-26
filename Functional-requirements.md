@@ -21,7 +21,7 @@
   * frozenWithForsiblyUnlockedByRelatives
   * completed
   * tentative
-* task must have one and only self completion state at any moment, [self completions states transitions described here](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates).
+* task must have one and only self completion state at any moment
 * task can have [pointed completion states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#PointedCompletionStates) and the [pointed transitions](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#pointedCompletionStatesTransitions)
   * frozenBy
 * task can have eight [internal execution states](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Execution-states#InternalExecutionStates)

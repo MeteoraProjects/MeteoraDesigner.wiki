@@ -44,7 +44,7 @@
       * mono strict internal execution
         * the similar to the serial-strict internal execution
 
-## M - Transition of internal execution states (common principle)
+## <a name =transitionsInternalExecutionStates>M - Transition of internal execution states (common principle)</a>
 * to any considered state is possible to switch from any internal execution state
   * (trigger_switchToInternalExecutionStateName - name of the state, any of eigth)
     * triggering

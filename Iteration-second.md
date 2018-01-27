@@ -1,7 +1,7 @@
 During second iteration these tasks will be implemented:
-  * (optional) generalized analysis classes with relationships;
-  * (optional) generalized analysis packages with relationships;
-  * (optional) generalized design classes with relationships;
-  * generalized design packages with relationships;
+  * (optional) generalized [analysis classes](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#analysisClasses) with relationships;
+  * (optional) generalized [analysis packages](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#analysisPackages) with relationships;
+  * (optional) generalized [design classes](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#designClasses) with relationships;
+  * generalized [design packages](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#designPackages) with relationships;
   * database scheme;
   * sitemap

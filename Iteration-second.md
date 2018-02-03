@@ -3,5 +3,5 @@ During second iteration these tasks will be implemented:
   * (optional) generalized [analysis packages](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#analysisPackages) with relationships;
   * (optional) generalized [design classes](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#designClasses) with relationships;
   * generalized [design packages](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Terms-and-descriptions#designPackages) with relationships;
-  * database scheme;
+  * [database scheme](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Database-scheme#DbScheme);
   * sitemap

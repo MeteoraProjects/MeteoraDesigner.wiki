@@ -5,10 +5,15 @@
 ### M - Business requirements
 * authentification and autorization
 * administrator and user roles
+* ability to create/read/update/delete tasks
 
 ### M - User requirements
-* M - ability to create/read/update/delete tasks
-* M - task must have description and planned start/end timestamps
+* M - any user has the name (from 1 to 333 charachters in the (full) name
+* M - any task belongs only to one user
+* M - task must have description
+* M - task must have planned start/end timestamps
+* M - task must have actual start/end timestamps
+* M - task must have task portfolio and only one
 * M - if the completion planned timestamp is happened before for not completed task, than the current time, user must recieve the notice 
 * M - task can have multiple internal subtasks and multiple external tasks
 * M - task can have multiple parent tasks (that mean in practice just task can be owned by multiple external, but can be convenient in some cases and logic desctiption) and multiple children tasks (the same notice, as for parent tasks)
@@ -49,7 +54,7 @@
   * importance
   * urgency
   * stability
-* O - task can have special custom metrics
+* O - task can have special custom (owned by user and belong to him only) metrics
 * M - task can have multiple contexts
 * M - context can have multiple internal contexts and multiple external contexts
 * M - user can use quick search service to find the tasks, sorted by start timestamp, whith lifetimes that belong to the time periods

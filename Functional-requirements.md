@@ -8,9 +8,9 @@
 * ability to create/read/update/delete tasks
 
 ### M - User requirements
-* M - any user has the name (from 1 to 333 charachters in the (full) name
+* M - any user has the name (from 1 to 6400 charachters in the (full) name)
 * M - any task belongs only to one user
-* M - task must have description
+* M - task must have description (from 1 to 6400000 charachters in the (full) name)
 * M - task must have planned start/end timestamps
 * M - task must have actual start/end timestamps
 * M - task must have task portfolio and only one
@@ -54,8 +54,10 @@
   * importance
   * urgency
   * stability
+* M - metric has desctiption (from 1 to 6400 charachters)
 * O - task can have special custom (owned by user and belong to him only) metrics
 * M - task can have multiple contexts
+* M - context has desctiption (from 1 to 6400 charachters)
 * M - context can have multiple internal contexts and multiple external contexts
 * M - user can use quick search service to find the tasks, sorted by start timestamp, whith lifetimes that belong to the time periods
   * yesterday's tasks

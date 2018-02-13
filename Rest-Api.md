@@ -3,3 +3,4 @@
 |--|--|--|
 |**User**|||
 |user/get|GET|get all users|
+|user/get{id}|GET|get user by id|

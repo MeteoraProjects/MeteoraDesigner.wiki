@@ -17,9 +17,11 @@
 |portfolios/|GET|get all porfolios||yes|
 |portfolios/|DELETE|delete all porfolios||yes|
 |portfolios/|POST|create portfolio|yes|yes|
-|portfolios/{id}|GET|get portfolios by id|yes|yes|
-|portfolios/byParameters|GET|get portfolios by parameters|yes|yes|
-|portfolios/{id}|PUT|update portfolios by id|yes|yes|
-|portfolios/{id}|DELETE|delete portfolios by id|yes|yes|
-|portfolios/{id}/user|GET|get user by portfolios||yes|
-|portfolios/{id}/tasks|GET|get task by portfolios|yes|yes|
+|portfolios/{id}|GET|get portfolio by id|yes|yes|
+|portfolios/byParameters|GET|get portfolio by parameters|yes|yes|
+|portfolios/{id}|PUT|update portfolio by id|yes|yes|
+|?portfolios/|DELETE|delete portfolio by id|yes|yes|
+|portfolios/{id}|DELETE|delete portfolio by id|yes|yes|
+|portfolios/{id}/user|GET|get user of portfolio||yes|
+|portfolios/{id}/tasks|GET|get task of portfolio|yes|yes|
+|portfolios/{id}/description|GET|get description of portfolio|yes|yes|

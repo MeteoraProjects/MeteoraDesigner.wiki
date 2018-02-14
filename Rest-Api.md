@@ -1,9 +1,9 @@
 ## Request table
-|URL path|Request method|Description|
-|--|--|--|
-|**User**|||
-|users/|GET|get all users|
-|users/|DELETE|delete all users|
+|URL path|Request method|Description|Permitted for users|Permitted for admins|
+|--|--|--|--|--|
+|**User**|
+|users/|GET|get all users||yes|
+|users/|DELETE|delete all users||yes|
 |users/|POST|create user|
 |users/{id}|GET|get user by id|
 |users/byParameters|GET|get user by parameters|

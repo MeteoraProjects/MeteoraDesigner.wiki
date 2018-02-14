@@ -12,7 +12,6 @@
 |users/{id}/portfolios|GET|get all user portfolios|yes|yes|
 |users/{id}/tasks|GET|get all user tasks|yes|yes|
 |users/{id}/contexts|GET|get all user contexts|yes|yes|
-|users/{id}/roles|GET|get all user roles|yes|yes|
 |**Portfolio**|
 |portfolios/|GET|get all porfolios||yes|
 |portfolios/|DELETE|delete all porfolios||yes|
@@ -24,4 +23,3 @@
 |portfolios/{id}|DELETE|delete portfolio by id|yes|yes|
 |portfolios/{id}/user|GET|get user of portfolio||yes|
 |portfolios/{id}/tasks|GET|get task of portfolio|yes|yes|
-|portfolios/{id}/description|GET|get description of portfolio|yes|yes|

@@ -25,5 +25,7 @@ The team members communicating via Skype, Telegram, email and have weekly meeten
   * the Reviewer proposes the reviews, which are considered by the Developer, who adds corresponding fixes, upgrades, visions and scopes (if it's possible and can be effectively implemented)
 * When the releases are made:
   * the releases are made after the iteration or other step is DONE and are corresponded to the stated goals
+* What is the definition of <a name = READY>READY</a> on each task
+  * a task is declared READY in the case if the functionality have been implemented, tested (if needed), optionally, builded by Travis CI and/or deployed on Heroku
 * What is the definition of <a name = DONE>DONE</a> on each task
   * a task is declared DONE in the case if the functionality have been implemented, tested, reviewed, and, optionally, builded by Travis CI and/or deployed on Heroku

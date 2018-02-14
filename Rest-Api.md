@@ -2,8 +2,8 @@
 |URL path|Request method|Description|Permitted for users|Permitted for admins|
 |--|--|--|--|--|
 |**User**|
-|users/|GET|get all users||yes|
 |users/|POST|create user|yes||
+|users/|GET|get all users||yes|
 |users/{id}|GET|get user by user id|yes||
 |users/byParameters|GET|get user by parameters|yes||
 |users/{id}|PUT|update user by user id|yes||

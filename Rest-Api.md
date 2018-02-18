@@ -9,6 +9,7 @@
 |users/{id}|PUT|update user by user id|yes||
 |users/|DELETE|delete all users||yes|
 |users/{id}|DELETE|delete user by user id|yes|yes|
+|users/{id}/roles|GET|get all user roles by user id||yes|
 |users/{id}/portfolios|GET|get all user portfolios by user id|yes||
 |users/{id}/tasks|GET|get all user tasks by user id|yes||
 |users/{id}/contexts|GET|get all user contexts by user id|yes||

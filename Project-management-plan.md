@@ -7,7 +7,7 @@
 ## <a name="projectDeadlines">Iterations and deadlines</a>
 * [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - till the 22th of January - DONE (27.01.2018)
 * [Iteration second](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-second) - till the 29th of January - READY, waiting for the review
-* Iteration third - till the 29th of February
+* [Iteration third](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-third) - till the 29th of February
 * Iteration forth - till the 29th of March
  
 ## Communication

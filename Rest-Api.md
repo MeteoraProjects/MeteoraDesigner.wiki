@@ -20,3 +20,13 @@
 |portfolios/|DELETE|delete all user porfolios|yes||
 |portfolios/{id}|DELETE|delete user portfolio by portfolio id|yes||
 |portfolios/{id}/tasks|GET|get tasks of user portfolio by portfolio id|yes||
+|**TaskContext**|
+|contexts/|POST|create context|yes||
+|contexts/{id}|GET|get user context by context id|yes||
+|contexts/byParameters|GET|get user contexts by parameters|yes||
+|contexts/{id}|PUT|update user context by context id|yes||
+|contexts/|DELETE|delete all user contexts|yes||
+|contexts/{id}|DELETE|delete user context by context id|yes||
+|contexts/{id}/tasks|GET|get tasks of user context by context id|yes||
+|contexts/{id}/externalcontexts|GET|get external contexts of user context by context id|yes||
+|contexts/{id}/internalcontexts|GET|get internal contexts of user context by context id|yes||

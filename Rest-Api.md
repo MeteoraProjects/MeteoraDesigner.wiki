@@ -31,3 +31,15 @@
 |contexts/{id}/tasks|GET|get tasks of user context by context id|yes||
 |contexts/{id}/externalcontexts|GET|get external contexts of user context by context id|yes||
 |contexts/{id}/internalcontexts|GET|get internal contexts of user context by context id|yes||
+|**Task**|
+|tasks/|POST|create task|yes||
+|tasks/{id}|GET|get user task by task id|yes||
+|tasks/byParameters|GET|get user tasks by parameters|yes||
+|tasks/{id}|PUT|update user task by task id|yes||
+|tasks/|DELETE|delete all user tasks|yes||
+|tasks/{id}|DELETE|delete user task by task id|yes||
+|tasks/{id}/externaltasks|GET|get external tasks of user task by task id|yes||
+|tasks/{id}/internaltasks|GET|get internal tasks of user task by task id|yes||
+|tasks/{id}/tasksBlockingTheTask|GET|get tasks blocking the user task by the task id|yes||
+|tasks/{id}/tasksBlockedByTheTask|GET|get tasks blocked by the user task by the task id|yes||
+|tasks/{id}/contexts|GET|get taskcontexts  of user task by the task id|yes||

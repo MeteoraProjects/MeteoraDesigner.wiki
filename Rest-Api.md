@@ -33,6 +33,7 @@
 |contexts/{id}/internalcontexts|GET|get internal contexts of user context by the context id|yes||
 |**Task** //TODO add definition to create(id, isClone) and changeInternal/Pointed/Executuion(id,toState,isRecurs)|
 |tasks/|POST|create task|yes||
+|tasks/{id}parameter(isClone)|POST|create task from existing one, parameter describes clone the subtasks or use the links|yes||
 |tasks/{id}|GET|get user task by task id|yes||
 |tasks/byParameters|GET|get user tasks by parameters|yes||
 |tasks/{id}|PUT|update user task by task id|yes||

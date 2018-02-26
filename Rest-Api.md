@@ -31,7 +31,7 @@
 |contexts/{id}/tasks|GET|get tasks of user context by the context id|yes||
 |contexts/{id}/externalcontexts|GET|get external contexts of user context by the context id|yes||
 |contexts/{id}/internalcontexts|GET|get internal contexts of user context by the context id|yes||
-|**Task**|
+|**Task** //TODO add definition to create(id, isClone) and changeInternal/Pointed/Executuion(id,toState,isRecurs)|
 |tasks/|POST|create task|yes||
 |tasks/{id}|GET|get user task by task id|yes||
 |tasks/byParameters|GET|get user tasks by parameters|yes||

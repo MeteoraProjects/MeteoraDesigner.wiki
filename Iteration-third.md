@@ -1,7 +1,7 @@
-## Tasks for third iteration
-* M - create H2 database with tables - READY;
-* M - upgrade models layer - in progress;
-  * M - add transfer objects - in progress;
-  * M - add spring entities annotations - READY;
-* M - create DAO level - in progress;
-* M - create tests for DAO level - in progress;
+## Tasks for third iteration - DONE
+* M - create H2 database with tables - DONE;
+* M - upgrade models layer - DONE;
+  * O - add transfer objects - iteration 4;
+  * M - add spring entities annotations - DONE;
+* M - create DAO level - DONE;
+* M - create tests for DAO level - DONE;

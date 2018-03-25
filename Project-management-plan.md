@@ -5,7 +5,7 @@
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
 ## <a name="projectDeadlines">Iterations and deadlines</a>
-* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - DONE (27.01.2018)
+* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - DONE
 * [Iteration second](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-second) - DONE
 * [Iteration third](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-third) - DONE
 * Iteration forth - till the 29th of March

@@ -5,9 +5,9 @@
 | Prokhor Krylov  | kmavropulo  | Reviewer |
 
 ## <a name="projectDeadlines">Iterations and deadlines</a>
-* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first) - DONE
-* [Iteration second](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-second) - DONE
-* [Iteration third](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-third) - DONE
+* [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first-(DONE)) - DONE
+* [Iteration second](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-second-(DONE)) - DONE
+* [Iteration third](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-third-(DONE)) - DONE
 * Iteration forth - in progress
  
 ## Communication

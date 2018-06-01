@@ -12,7 +12,6 @@
     * state for tasks that are drafts
     * always unique (fields set is unique)
     * progress must be equal to zero
-    * can't have frozen by status, so as its children
   * enabled
     * any task, prepared for execution
     * relatives can have any completion/execution states and progresses
@@ -45,18 +44,23 @@
     * internal tasks must be completed (except the cases, when the task has non-strict internal execution state, then completed and frozen states are permitted)
     * progress must be equal to 100 percent
   * tentative
-    * any task that is completed with non-strict internal execution state, but the internal subtask (after the completion of the master task) is switched to active or enabled self completion state 
+    * any task that is completed with non-strict internal execution state, but the internal subtask (after the completion of the master task) is switched to active or enabled self completion state from any of frozen states
     * progress can be any percent
 
 ## <a name="transitionsSelfCompletionStates"> M - Transitions of self completion states</a>
+* to new state is possible from
+  * this is the initial state for all tasks
+    * (trigger_createNewTask)
+      * triggering
+        * user creates new task
+    * (guard1.1.1()) check that fields are zeros
 * to disabled state is possible from
   * disabled state
     * (trigger_updateCheckNoCycle)
       * triggering
         * user updating the changes in existing draft 
-    * (postCondition1.1.1()) check that fields set is unique
-    * (postCondition1.1.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled
-    * (postCondition1.1.3()) [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) (drafts and their internal  tasks can't be frozenBy)
+    * (guard1.1.1()) check that fields set is unique
+    * (guard1.1.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion state will be disabled
   * any other state
     * (trigger_setSelfComplitionStateDisabled)
       * triggering
@@ -65,17 +69,16 @@
           * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones (disabled tasks, that are clones)
         * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even after creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
-    * (postCondition1.2.1()) check that fields set is unique
-    * (postCondition1.2.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled
-    * (postCondition1.2.3()) logging the changing state
-    * (postCondition1.2.4()) ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
+    * (guard1.2.1()) check that fields set is unique
+    * (guard1.2.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled
+    * (action1.2.3()) logging the changing state
+    * (action1.2.4()) if from one of frozen states, refresh pointedBy state
 * to enabled state is possible from
   * enabled state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing enabled task
     * (postCondition2.1.1()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled
-    * (postCondition2.1.2()) [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * any other state
     * (trigger_setSelfComplitionStateEnabled)
       * triggering
@@ -84,10 +87,11 @@
           * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones
         * when a user use the the option to forcibly switch the existing/draft task's internal subtask's  (and recursively subtask's internal relatives) states to enabled
-    * (postCondition2.2.1()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks recursively" safe completion state will be enabled
-    * (postCondition2.2.2()) verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
-    * (postCondition2.2.3()) logging the changing state
-    * (postCondition2.2.4()) ask the user if [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
+    * (guard2.2.1()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks recursively" safe completion state will be enabled
+    * (action2.2.2()) logging the changing state
+    * (action2.2.3()) if from one of frozen states, refresh pointedBy state
+
+//TODO update
 * to active state is possible from
   * active state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)

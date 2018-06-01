@@ -4,6 +4,10 @@
    * describing a task's self conditions in the context of the completion stage
    * a task must have one and only self completion state at any moment
 * self completion states are
+* new
+    * state for tasks that are new
+    * have no id
+    * all fields are zeros
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)

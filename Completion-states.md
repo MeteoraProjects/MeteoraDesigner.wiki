@@ -5,16 +5,15 @@
    * a task must have one and only self completion state at any moment
 * self completion states are
 * new
-    * state for tasks that are new
+    * initial state for all new tasks
     * have no id
     * all fields are zeros
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
     * progress must be equal to zero
-    * drafts and their internal tasks can't be frozenBy
+    * can't have frozen by status, so as its children
   * enabled
-    * initial state for all new tasks
     * any task, prepared for execution
     * relatives can have any completion/execution states and progresses
     * progress must be equal to zero

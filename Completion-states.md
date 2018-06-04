@@ -87,17 +87,17 @@
     * (guard3.1.2()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled (init the changing state and check)
     * (guard3.1.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
     * (action3.1.4()) logging the changing state
-  * any other state
+  * new or disabled or clone of any other
     * (trigger_setSelfComplitionStateEnabled)
       * triggering
-        * when user switch task to enabled in the handmode from the subsequent states back
         * when user creating new task from existing task or from draft
-          * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
+          * the clone of the existing/draft task is creating
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones
         * when a user use the the option to forcibly switch the existing/draft task's internal subtask's  (and recursively subtask's internal relatives) states to enabled
-    * (guard2.2.1()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks recursively" safe completion state will be enabled
-    * (action2.2.2()) logging the changing state
-    * (action2.2.3()) if from one of frozen states, refresh pointedBy state
+    * (guard3.2.1()) verify task's progress is lesser than 100%
+    * (guard3.2.2()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled (init the changing state and check)
+    * (guard3.2.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
+    * (action3.2.4()) logging the changing state
 
 //TODO update
 * to active state is possible from

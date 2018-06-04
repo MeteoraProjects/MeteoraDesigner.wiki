@@ -60,7 +60,8 @@
       * triggering
         * user updating the changes in existing draft 
     * (guard1.1.1()) check that fields set is unique
-    * (guard1.1.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion state will be disabled
+    * (guard1.1.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion state will be disabled (init the cloning and check)
+    * (guard1.1.3()) verify task's that must be cloned by users choice are disabled (init the cloning and check)
   * any other state
     * (trigger_setSelfComplitionStateDisabled)
       * triggering
@@ -70,7 +71,8 @@
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones (disabled tasks, that are clones)
         * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even after creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
     * (guard1.2.1()) check that fields set is unique
-    * (guard1.2.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled
+    * (guard1.2.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled (init the cloning and check)
+    * (guard2.2.3()) verify task's that must be cloned by users choice are disabled (init the cloning and check)
     * (action1.2.3()) logging the changing state
     * (action1.2.4()) if from one of frozen states, refresh pointedBy state
 * to enabled state is possible from

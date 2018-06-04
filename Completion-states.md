@@ -11,7 +11,7 @@
   * disabled
     * state for tasks that are drafts
     * always unique (fields set is unique)
-    * progress must be equal to zero
+    * progress must be from zero till the 99,(9) percent
   * enabled
     * any task, prepared for execution
     * relatives can have any completion/execution states and progresses

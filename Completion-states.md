@@ -105,8 +105,10 @@
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing active task
-    * (postCondition3.1.1()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be active
-    * (postCondition3.1.2()) [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
+    * (guard4.1.1()) check that progress is lesser than 100%
+    * (guard4.1.2()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
+    * (guard4.1.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
+    * (action4.1.4()) logging the changing state
   * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
     * (preCondition3.1.1()) verify, that the task's state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateActive)

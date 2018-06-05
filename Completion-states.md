@@ -118,9 +118,10 @@
         * user have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to frozen
     * (guard5.1.1()) check that previous state is one of the list - enabled, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, completed, tentative
     * (guard5.1.2()) check that progress is lesser than 100%
-    * (guard5.1.3()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively" safe completion will be frozen (init setting the changing state and check)
-    * (guard5.1.4()) refresh pointedBy state or states (!)
-    * (action5.1.5()) logging the changing state
+    * (guard5.1.3()) activate functionality - all related/dependent tasks with according the rules as it was said before will have the frozenBy status caused by this tasks state
+    * (guard5.1.4()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively" safe completion will be frozen (init setting the changing state and check)
+    * (guard5.1.5()) refresh pointedBy state or states (!)
+    * (action5.1.6()) logging the changing state
 * to frozenWithForciblyUnlockedRelativesBy is possible from
   * frozenWithForciblyUnlockedRelativesBy state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
@@ -133,7 +134,7 @@
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFrozenWithForciblyUnlockedRelativesBy
     * (guard6.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelatives, active, completed, tentative
     * (guard6.1.2()) check that progress is lesser than 100%
-    * (guard6.1.3()) activate the future adding information about the unlocker to the frozenWithForciblyUnlockedRelativesBy's task, so during attempt to change state/any frozenBy condition the application authentificates the caller task and authorize it (give the right to change the frozenBy task or prohibiting the changing if id of the caller is not the same, as the unlocker's id)
+    * (guard6.1.3()) activate functionality - unlockers tasks wont't have the frozenBy status caused by this tasks state (the future adding information about the unlocker to the frozenWithForciblyUnlockedRelativesBy's task, so during attempt to change state/any frozenBy condition the application authentificates the caller task and authorize it (give the right to change the frozenBy task or prohibiting the changing if id of the caller is not the same, as the unlocker's id))
     * (guard6.1.4()) verify task's with internal relatives, in case of the choozen option "freeze with forcibly unlocked relatives by all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelativesBy (init setting the changing state and check)
     * (guard6.1.5()) refresh pointedBy state or states (!)
     * (action6.1.6()) logging the changing state
@@ -142,8 +143,6 @@
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelatives task
-    * (postCondition6.1.1()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozenWithForciblyUnlockedRelatives
-    * (postCondition6.1.2()) [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed
     * (preCondition6.1()) verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelatives)
@@ -151,11 +150,12 @@
         * when user switch task to FrozenWithForciblyUnlockedRelatives in the handmode
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFrozenWithForciblyUnlockedRelatives
         * deleting information, if exists, about the existing frozenBy task, caused by the frozen task, so the freezing of the task doesn't affect all the relative tasks
-    * (postCondition6.2.1()) verify that there won't be any frozenBy point states caused by some previous state
-    * (postCondition6.2.2()) verify task's with internal relatives, in case of the choozen option "set FreezeWithForciblyUnlockedRelatives state for all internal tasks recursively" safe completion state will be FrozenWithForciblyUnlockedRelatives
-    * (postCondition6.2.3()) verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective) 
-    * (postCondition6.2.4()) logging the changing state
-    * (postCondition6.2.5()) ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
+    * (guard7.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, active, completed, tentative
+    * (guard7.1.2()) check that progress is lesser than 100%
+    * (guard7.1.3()) activate functionality - there won't be any frozenBy point states for all tasks caused by this tasks state
+    * (guard7.1.4()) verify task's with internal relatives, in case of the choozen option ""freeze with forcibly unlocked relatives" all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelatives (init setting the changing state and check)
+    * (guard7.1.5()) refresh pointedBy state or states (!)
+    * (action7.1.6()) logging the changing state
 * to completed state is possible from
   * completed state
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)

@@ -166,6 +166,7 @@
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to completed
     * (guard8.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative, completed
     * (guard8.1.2()) check that progress equals 100%
+    * (guard8.1.2()) check that all internal subtasks progress equals 100%
     * (guard8.1.3()) verify task's with internal relatives, in case of the choozen option "complete all internal tasks recursively" safe completion will be complete (init setting the changing state and check)
     * (guard8.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
     * (action8.1.5()) logging the changing state
@@ -174,13 +175,13 @@
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing tentative task
-    * (postCondition8.1.1()) [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * completed state
-    * (preCondition8.2.1()) verify, that the task's state is completed
     * (trigger_setSelfComplitionStateTentative)
       * triggering
-        * when automatically changing the state of the internal task, that belongs to a previously completed task (for example, in the case of using one of non-strict internal execution states)
-    * (postCondition8.2.1()) logging the changing state
+        * when automatically changing the state of the internal task from frozen to another state, that belongs to a previously completed task (in the case of using one of non-strict internal execution states), and recursively to all master tasks, that are completed
+        * when changing the state of the internal task from completed to any other with progress lesser that 100%, that belongs to a previously completed task (for any internal execution states), and recursively to all master tasks, that are completed
+    * (guard9.1.1()) check that previous state is completed
+    * (action9.1.2()) logging the changing state
 
 # M - Pointed completion states
 ## <a name="pointedCompletionStates">M - Pointed completion states description</a>

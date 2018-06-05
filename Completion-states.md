@@ -104,7 +104,7 @@
     * (guard4.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, tentative, completed
     * (guard4.1.2()) check that progress is lesser than 100%
     * (guard4.1.3()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
-    * (guard4.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
+    * (guard4.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
     * (action4.1.5()) logging the changing state
 * to frozen state is possible from
   * frozen state
@@ -164,12 +164,11 @@
       * triggering
         * when user switch task to completed in the handmode
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to completed
-    * (guard7.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative, completed
-    * (guard7.1.2()) check that progress is lesser than 100%
-    * (guard7.1.3()) activate functionality - there won't be any frozenBy point states for all tasks caused by this tasks state
-    * (guard7.1.4()) verify task's with internal relatives, in case of the choozen option ""freeze with forcibly unlocked relatives" all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelatives (init setting the changing state and check)
-    * (guard7.1.5()) refresh pointedBy state or states (!)
-    * (action7.1.6()) logging the changing state
+    * (guard8.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative, completed
+    * (guard8.1.2()) check that progress equals 100%
+    * (guard8.1.3()) verify task's with internal relatives, in case of the choozen option "complete all internal tasks recursively" safe completion will be complete (init setting the changing state and check)
+    * (guard8.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
+    * (action8.1.5()) logging the changing state
 * to tentative state is possible from
   * tentative state
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)

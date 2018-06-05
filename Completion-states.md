@@ -102,7 +102,7 @@
       * triggering
         * when user switch task to active in the handmode
         * when user will have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to active
-     * (guard4.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
+    * (guard4.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (guard4.1.2()) check that progress is lesser than 100%
     * (guard4.1.3()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
     * (guard4.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
@@ -112,19 +112,17 @@
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing frozen task
-    * (postCondition4.1.1()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks" recursively subtask's internal relatives) self completion state will be frozen
-    * (postCondition4.1.2()) [updateCheckNoCycleValidateFrozenByRenewal](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions)
   * enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
     * (preCondition4.2.1()) verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateFrozen)
       * triggering
         * when user switch task to frozen in the handmode
         * user have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to frozen
-    * (postCondition4.2.1()) verify task's mentioned in state description relatives will get frozenBy status
-    * (postCondition4.2.2()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively safe completion state will be frozen
-    * (postCondition4.2.3()) verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
-    * (postCondition4.2.4()) logging the changing state
-    * (postCondition4.2.5()) ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
+    * (guard5.1.1()) check that previous state is one of the list - enabled, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, completed, tentative
+    * (guard5.1.2()) check that progress is lesser than 100%
+    * (guard5.1.3()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively" safe completion will be frozen (init setting the changing state and check)
+    * (guard5.1.4()) refresh pointedBy state or states (!)
+    * (action5.1.5()) logging the changing state
 * to frozenWithForciblyUnlockedRelativesBy is possible from
   * frozenWithForciblyUnlockedRelativesBy state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)

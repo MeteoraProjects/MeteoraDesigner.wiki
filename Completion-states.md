@@ -60,12 +60,7 @@
     * (trigger_updateCheckNoCycle)
       * triggering
         * user updating the changes in existing draft 
-    * (guard1.1.1()) check that fields set is unique
-    * (guard1.1.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion state will be disabled (init the cloning, setting state and check)
-    * (guard1.1.3()) verify task's that must be cloned by special users choice are disabled (init the cloning and check)
-    * (guard1.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
-    * (action1.1.5()) logging the changing state
-  * any other state
+  * from clone of any other
     * (trigger_setSelfComplitionStateDisabled)
       * triggering
         * when user creating the draft from existing task or from draft the created new task (draft) is with disabled state
@@ -73,21 +68,18 @@
           * the clone of the existing/draft task is creating and the clone's progress is automatically setting to zero
           * user have the option to save the existing/draft internal subtasks (and recursively subtask's internal relatives) or the clones (disabled tasks, that are clones)
         * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even after creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
-    * (guard2.2.1()) check that fields set is unique
-    * (guard2.2.2()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled (init the cloning, setting state and check)
-    * (guard2.2.3()) verify task's that must be cloned by users choice are disabled (init the cloning with setting state and check)
-    * (guard2.2.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
-    * (action2.2.5()) logging the changing state
+    * (guard2.2.1()) check that clone is constructed
+    * (guard2.2.2()) check that fields set is unique
+    * (guard2.2.3()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled (init the cloning, setting state and check)
+    * (guard2.2.4()) verify task's that must be cloned by users choice are disabled (init the cloning with setting state and check)
+    * (guard2.2.5()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
+    * (action2.2.6()) logging the changing state
 * to enabled state is possible from
   * enabled state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing enabled task
-    * (guard3.1.1()) verify task's progress is lesser than 100%
-    * (guard3.1.2()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled (init the changing state and check)
-    * (guard3.1.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
-    * (action3.1.4()) logging the changing state
-  * new or disabled or clone of any other
+  * any state
     * (trigger_setSelfComplitionStateEnabled)
       * triggering
         * when user creating new task from existing task or from draft
@@ -98,27 +90,23 @@
     * (guard3.2.2()) verify task's with internal relatives, in case of the choozen option "enable all internal tasks" recursively subtask's internal relatives) safe completion state will be enabled (init the changing state and check)
     * (guard3.2.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
     * (action3.2.4()) logging the changing state
-
 //TODO update
 * to active state is possible from
   * active state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing active task
-    * (guard4.1.1()) check that progress is lesser than 100%
-    * (guard4.1.2()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
-    * (guard4.1.3()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
-    * (action4.1.4()) logging the changing state
   * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
     * (preCondition3.1.1()) verify, that the task's state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateActive)
       * triggering
         * when user switch task to active in the handmode
         * when user will have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to active
-    * (postCondition3.2.1()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" self completion state will be active
-    * (postCondition3.2.2()) verify/update the future renewal pointed completion states for the user's tasks (//TODO more effective)
-    * (postCondition3.2.3()) logging the changing state
-    * (postCondition3.2.4()) ask the user [updateCheckNoCycle](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Abstract-options#AbstractOptions) or not
+     * (guard4.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
+    * (guard4.1.2()) check that progress is lesser than 100%
+    * (guard4.1.3()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
+    * (guard4.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
+    * (action4.1.5()) logging the changing state
 * to frozen state is possible from
   * frozen state
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)

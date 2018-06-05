@@ -97,7 +97,6 @@
       * triggering
         * user updating the changes in existing active task
   * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
-    * (preCondition3.1.1()) verify, that the task's state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateActive)
       * triggering
         * when user switch task to active in the handmode
@@ -113,7 +112,6 @@
       * triggering
         * user updating the changes in existing frozen task
   * enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
-    * (preCondition4.2.1()) verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed, tentative
     * (trigger_setSelfComplitionStateFrozen)
       * triggering
         * when user switch task to frozen in the handmode
@@ -129,7 +127,6 @@
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelativesBy task
   * enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed
-    * (preCondition5.2()) verify, that the task's state is one of the list - enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelativesBy)
       * triggering
         * when user switch task to FrozenWithForciblyUnlockedRelativesBy in the handmode

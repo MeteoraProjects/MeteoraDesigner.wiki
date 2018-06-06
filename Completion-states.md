@@ -197,16 +197,22 @@
     * the frozenBy state can be applied for not disabled and not completed
       * internal relatives of frozen task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
       * external relatives for frozenBy task (with strict internal execution state) and their (external relatives) external, parent, children tasks (and recursively for all their corresponding (parents for parents, children for children, external for external) relatives with strict internal execution state)
-    * blocked progress can by from zero to 99,(9)%
-    * any changing for the considered task is impossible for stricts (except the cases when the self completion state of the blocked (other) task is frozenWithUnlockedRelatives or frozenWithUnclockedBy (unlockers can unlock changing the frozenBy task)
+    * blocked progress can be from zero to 99,(9)%
+    * in the cases when the self completion state of the blocked (frozen) task is frozenWithUnlockedRelatives all dependent tasks with strict execution type act like non-strict ones and if the considered state is frozenWithUnclockedBy unlockers can continue execution like non-strick ones
 
 ## <a name="pointedCompletionStatesTransitions">M - Transitions of the pointed completion states</a>
 * to frozenBy is possible from any pointed transition state
   * (trigger_setPointedComplitionStateFrozenBy)
     * triggering
       * automatically for the mentioned in descriptions relatives of some task that is in frozen or frozenWithUnlockedRelativesBy state
-  * (postCondition9.1()) check than task is not finished or disabled
-  * (postCondition9.2()) verify/update the renewal pointed completion states for the user's tasks
-    * (postCondition9.2.1()) check that frozenBy will be for internal relatives of frozen task (any execution type, all internal subtasks and recursively for all internal subtask's internal relatives)
-    * (postCondition9.2.1()) check that frozenBy will be for external relatives of frozen (strict internal execution state, all external, parent, children tasks and recursively all their relatives with strict internal execution state)
-  * (postCondition9.3()) logging the changing state
+    * (guard9.1.1()) check than task is not finished or disabled
+    * (guard9.1.2()) (implicit) check that progress lesser than 100%
+    * (guard9.1.3()) verify/update the renewal pointed completion states for the user's tasks
+      * (guard9.1.3.1()) check that frozenBy will be for internal relatives of frozen task
+        * (guard9.1.3.1.1())any execution type relatives, all internal subtasks and recursively for all internal subtask's internal relatives;
+        * (guard9.1.3.1.2())strict execution type intercection-type-relatives of all internal subtasks (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
+      * (guard9.1.3.2()) check that frozenBy will be for external relatives of frozen task
+        * (guard9.1.3.2.1())strict internal execution state relatives and recursively all their relatives with strict internal execution state
+        * (guard9.1.3.2.2())strict execution type intercection-type-relatives of external tasks with strict execution type (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
+      * (guard9.1.3.3())in other cases, all members of master tasks (master tasks with any strict type execution state), that have frozenBy neighbours, become frozenBy (members of tasks with strict sequential execution type become frozenBy only when master tasks current subtask is the frozenBy) and recursively
+    * (action9.1.4()) logging the changing state

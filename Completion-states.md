@@ -205,14 +205,14 @@
   * (trigger_setPointedComplitionStateFrozenBy)
     * triggering
       * automatically for the mentioned in descriptions relatives of some task that is in frozen or frozenWithUnlockedRelativesBy state
-    * (guard9.1.1()) check than task is not finished or disabled
-    * (guard9.1.2()) (implicit) check that progress lesser than 100%
-    * (guard9.1.3()) verify/update the renewal pointed completion states for the user's tasks
-      * (guard9.1.3.1()) check that frozenBy will be for internal relatives of frozen task
-        * (guard9.1.3.1.1())any execution type relatives, all internal subtasks and recursively for all internal subtask's internal relatives;
-        * (guard9.1.3.1.2())strict execution type intercection-type-relatives of all internal subtasks (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
-      * (guard9.1.3.2()) check that frozenBy will be for external relatives of frozen task
-        * (guard9.1.3.2.1())strict internal execution state relatives and recursively all their relatives with strict internal execution state
-        * (guard9.1.3.2.2())strict execution type intercection-type-relatives of external tasks with strict execution type (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
-      * (guard9.1.3.3())in other cases, all members of master tasks (master tasks with any strict type execution state), that have frozenBy neighbours, become frozenBy (members of tasks with strict sequential execution type become frozenBy only when master tasks current subtask is the frozenBy) and recursively
-    * (action9.1.4()) logging the changing state
+    * (guard10.1.1()) check than task is not finished or disabled
+    * (guard10.1.2()) (implicit) check that progress lesser than 100%
+    * (guard10.1.3()) verify/update the renewal pointed completion states for the user's tasks
+      * (guard10.1.3.1()) check that frozenBy will be for internal relatives of frozen task
+        * (guard10.1.3.1.1())any execution type relatives, all internal subtasks and recursively for all internal subtask's internal relatives;
+        * (guard10.1.3.1.2())strict execution type intercection-type-relatives of all internal subtasks (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
+      * (guard10.1.3.2()) check that frozenBy will be for external relatives of frozen task
+        * (guard10.1.3.2.1())strict internal execution state relatives and recursively all their relatives with strict internal execution state
+        * (guard10.1.3.2.2())strict execution type intercection-type-relatives of external tasks with strict execution type (intersection-type-relatives with strict sequential execution type become frozenBy only when their the current subtask is the frozenBy)
+      * (guard10.1.3.3())in other cases, all members of master tasks (master tasks with any strict type execution state), that have frozenBy neighbours, become frozenBy (members of tasks with strict sequential execution type become frozenBy only when master tasks current subtask is the frozenBy) and recursively
+    * (action10.1.4()) logging the changing state

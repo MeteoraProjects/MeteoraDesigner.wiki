@@ -27,7 +27,7 @@
     * progress must be from zero till the 99,(9) percent
     * progress changing is blocked
   * frozenWithForciblyUnlockedRelatives
-    * this state is for blocked tasks, describes that none of the relatives of the frozenWithForciblyUnlockedRelatives task gets frozenBy self completion state so restrictions for the strict internal execution modes doesn't apply
+    * this state is for blocked tasks, describes that none of the strict master-relatives of the frozenWithForciblyUnlockedRelatives task gets frozenBy self completion state (restrictions for the strict internal execution modes doesn't apply for the master-tasks of the considered task and does not affects straight its horisontal (same layer) relatives), but all the restrictions still enabled for all consideres tasks subtasks
     * relatives can have any completion/execution states and progresses
     * progress can by from zero to 99,(9)%
     * progress changing is blocked
@@ -148,10 +148,9 @@
       * triggering
         * when user switch task to FrozenWithForciblyUnlockedRelatives in the handmode
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to StateFrozenWithForciblyUnlockedRelatives
-        * deleting information, if exists, about the existing frozenBy task, caused by the frozen task, so the freezing of the task doesn't affect all the relative tasks
     * (guard7.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelatives, active, completed, tentative
     * (guard7.1.2()) check that progress is lesser than 100%
-    * (guard7.1.3()) activate functionality - there won't be any frozenBy point states for all tasks caused by this tasks state
+    * (guard7.1.3()) activate functionality - there won't be any frozenBy point states for all master and same layer relatives tasks caused straight by this tasks state; update other relatives frozenBy states)
     * (guard7.1.4()) verify task's with internal relatives, in case of the choozen option ""freeze with forcibly unlocked relatives" all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelatives (init setting the changing state and check)
     * (guard7.1.5()) refresh pointedBy state or states (!)
     * (action7.1.6()) logging the changing state

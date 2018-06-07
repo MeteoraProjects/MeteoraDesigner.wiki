@@ -70,7 +70,7 @@
         * when a user use the option to forcibly switch the existing/draft task's internal subtask's (and recursively subtask's internal relatives) states to disabled (it means for the disabled tasks, that even after creation user can drop the links to other tasks of the user from the considered disabled task and thus make subtasks clones)
     * (guard2.2.1()) check that clone is constructed
     * (guard2.2.2()) check that fields set is unique
-    * (guard2.2.3()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled (init the cloning, setting state and check)
+    * D (guard2.2.3()) verify task's with internal relatives, in case of the choozen option "disable all internal tasks recursively" safe completion will be disabled (init the cloning, setting state and check)
     * (guard2.2.4()) verify task's that must be cloned by users choice are disabled (init the cloning with setting state and check)
     * (guard2.2.5()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states
     * (action2.2.6()) logging the changing state
@@ -103,7 +103,7 @@
         * when user will have the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to active
     * (guard4.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, tentative, completed
     * (guard4.1.2()) check that progress is lesser than 100%
-    * (guard4.1.3()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
+    * D (guard4.1.3()) verify task's with internal relatives, in case of the choozen option "activate all internal tasks recursively" safe completion will be active (init setting the changing state and check)
     * (guard4.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
     * (action4.1.5()) logging the changing state
 * to frozen state is possible from
@@ -119,7 +119,7 @@
     * (guard5.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, tentative, completed
     * (guard5.1.2()) check that progress is lesser than 100%
     * (guard5.1.3()) activate functionality - all related/dependent tasks with according the rules as it was said before will have the frozenBy status caused by this tasks state
-    * (guard5.1.4()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively" safe completion will be frozen (init setting the changing state and check)
+    * D (guard5.1.4()) verify task's with internal relatives, in case of the choozen option "freeze all internal tasks recursively" safe completion will be frozen (init setting the changing state and check)
     * (guard5.1.5()) refresh pointedBy state or states (!)
     * (action5.1.6()) logging the changing state
 * to frozenWithForciblyUnlockedRelativesBy is possible from
@@ -135,7 +135,7 @@
     * (guard6.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, active, completed, tentative
     * (guard6.1.2()) check that progress is lesser than 100%
     * (guard6.1.3()) activate functionality - unlockers tasks wont't have the frozenBy status caused by this tasks state (the future adding information about the unlocker to the frozenWithForciblyUnlockedRelativesBy's task, so during attempt to change state/any frozenBy condition the application authentificates the caller task and authorize it (give the right to change the frozenBy task or prohibiting the changing if id of the caller is not the same, as the unlocker's id))
-    * (guard6.1.4()) verify task's with internal relatives, in case of the choozen option "freeze with forcibly unlocked relatives by all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelativesBy (init setting the changing state and check)
+    * D (guard6.1.4()) verify task's with internal relatives, in case of the choozen option "freeze with forcibly unlocked relatives by all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelativesBy (init setting the changing state and check)
     * (guard6.1.5()) refresh pointedBy state or states (!)
     * (action6.1.6()) logging the changing state
 * to frozenWithforciblyUnlockedRelatives state is possible from
@@ -151,7 +151,7 @@
     * (guard7.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelatives, active, completed, tentative
     * (guard7.1.2()) check that progress is lesser than 100%
     * (guard7.1.3()) activate functionality - there won't be any frozenBy point states for all master and same layer relatives tasks caused straight by this tasks state; update other relatives frozenBy states)
-    * (guard7.1.4()) verify task's with internal relatives, in case of the choozen option ""freeze with forcibly unlocked relatives" all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelatives (init setting the changing state and check)
+    * D (guard7.1.4()) verify task's with internal relatives, in case of the choozen option ""freeze with forcibly unlocked relatives" all internal tasks recursively" safe completion will be frozenWithForciblyUnlockedRelatives (init setting the changing state and check)
     * (guard7.1.5()) refresh pointedBy state or states (!)
     * (action7.1.6()) logging the changing state
 * to completed state is possible from
@@ -166,7 +166,7 @@
     * (guard8.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative, completed
     * (guard8.1.2()) check that progress equals 100%
     * (guard8.1.2()) check that all internal subtasks progress equals 100%
-    * (guard8.1.3()) verify task's with internal relatives, in case of the choozen option "complete all internal tasks recursively" safe completion will be complete (init setting the changing state and check)
+    * D (guard8.1.3()) verify task's with internal relatives, in case of the choozen option "complete all internal tasks recursively" safe completion will be complete (init setting the changing state and check)
     * (guard8.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
     * (action8.1.5()) logging the changing state
 * to tentative state is possible from

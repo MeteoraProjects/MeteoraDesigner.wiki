@@ -1,4 +1,5 @@
-[[https://github.com/MeteoraProjects/MeteoraDesigner/blob/master/FSM_self_compl_state.png|alt=StateMachine SelfCompletionState]]
+## FSM Self Completion States (old version, current updated logic is in the self completion states page)
+[[https://github.com/MeteoraProjects/MeteoraDesigner/blob/master/src/main/resources/external/fsm/self_completion_states/FSM_self_compl_state.png|alt=StateMachine SelfCompletionState]]
 
 ## Updating Pointed Completion State: FrozenBy
 ### Updating master tasks after actor task has been set to Freezed/FreezedWithForciblyUnlockedRelativesBy (snippet)

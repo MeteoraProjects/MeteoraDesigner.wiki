@@ -8,7 +8,8 @@
 * [Iteration first](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-first-(DONE)) - DONE
 * [Iteration second](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-second-(DONE)) - DONE
 * [Iteration third](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-third-(DONE)) - DONE
-* Iteration forth - in progress
+* [Iteration forth](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Iteration-forth-(in-progress)) - in progress
+
  
 ## Communication
 The team members communicating via Skype, Telegram, email and have weekly meetengs.

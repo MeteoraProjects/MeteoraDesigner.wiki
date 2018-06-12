@@ -1,4 +1,4 @@
-## FSM Self Completion States (old version, current updated logic is in the self completion states page)
+## FSM Self Completion States (old version, current updated logic is in the [completion states page](https://github.com/MeteoraProjects/MeteoraDesigner/wiki/Completion-states#SelfCompletionStates)).
 [[https://github.com/MeteoraProjects/MeteoraDesigner/blob/master/src/main/resources/external/fsm/self_completion_states/FSM_self_compl_state.png|alt=StateMachine SelfCompletionState]]
 
 ## Updating Pointed Completion State: FrozenBy

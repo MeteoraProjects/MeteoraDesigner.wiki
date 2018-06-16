@@ -96,7 +96,7 @@
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing active task
-  * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
+  * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, tentative, completed
     * (trigger_setSelfComplitionStateActive)
       * triggering
         * when user switch task to active in the handmode
@@ -111,7 +111,7 @@
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing frozen task
-  * enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, completed
+  * enabled, active, FrozenWithForciblyUnlockedRelativesBy, FrozenWithForciblyUnlockedRelatives, tentative, completed
     * (trigger_setSelfComplitionStateFrozen)
       * triggering
         * when user switch task to frozen in the handmode
@@ -127,7 +127,7 @@
     * (trigger_updateCheckNoCycleValidateFrozenByRenewal)
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelativesBy task
-  * enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed
+  * enabled, active, FrozenWithForciblyUnlockedRelatives, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelativesBy)
       * triggering
         * when user switch task to FrozenWithForciblyUnlockedRelativesBy in the handmode
@@ -143,7 +143,7 @@
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing frozenWithForciblyUnlockedRelatives task
-  * enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed
+  * enabled, active, FrozenWithForciblyUnlockedRelativesBy, frozen, completed, tentative
     * (trigger_setSelfComplitionStateFrozenWithForciblyUnlockedRelatives)
       * triggering
         * when user switch task to FrozenWithForciblyUnlockedRelatives in the handmode
@@ -159,6 +159,7 @@
     * (trigger_updateCheckNoCycleValidateFrozenRenewal)
       * triggering
         * user updating the changes in existing completed task
+  * enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative
     * (trigger_setSelfComplitionStateComplited)
       * triggering
         * when user switch task to completed in the handmode

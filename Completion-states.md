@@ -166,7 +166,7 @@
         * when user use the option to forcibly switch task's internal subtask's (and recursively subtask's internal relatives) states to completed
     * (guard8.1.1()) check that previous state is one of the list - enabled, frozen, FrozenWithForciblyUnlockedRelativesBy,FrozenWithForciblyUnlockedRelativesBy, active, tentative, completed
     * (guard8.1.2()) check that progress equals 100%
-    * (guard8.1.2()) check that all internal subtasks progress equals 100%
+    * (guard8.1.2()) check that all internal subtasks are completed (if considered task has strict execution  state) or internal tasks completed/frozenBy/anyBlocked state(if considered task is non-strict execution state)
     * D (guard8.1.3()) verify task's with internal relatives, in case of the choozen option "complete all internal tasks recursively" safe completion will be complete (init setting the changing state and check)
     * (guard8.1.4()) if moved from one of frozen states the task/or it's subtasks, refresh pointedBy state/states (!)
     * (action8.1.5()) logging the changing state
